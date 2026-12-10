@@ -1,6 +1,9 @@
 /* EcoAI – low-energy AI assistant (PWA)
  * All data stays on the device (localStorage). Replies are simulated;
  * energy, time and cost figures are illustrative estimates.
+ * Energy calibration (Dec 2026): OpenAI's measurement of ChatGPT/Codex queries
+ * (Chun et al., "Inference Water and Energy Use", 2026-12-09): median 0.33 Wh,
+ * mean 2.9 Wh, 0.15 g CO2e per median query (US grid, location-based).
  */
 (function () {
   "use strict";
@@ -8,8 +11,8 @@
   /* ------------------------------------------------------------------ *
    * Models & constants
    * ------------------------------------------------------------------ */
-  var WORST = 0.03;      // kWh / request of the heaviest tier (reference)
-  var CO2 = 400;         // g CO₂ per kWh (grid average, illustrative)
+  var WORST = 0.003;     // kWh / request of the heaviest tier (≈ OpenAI mean 2.9 Wh)
+  var CO2 = 450;         // g CO₂e per kWh (OpenAI 2026: 0.15 g / 0.33 Wh, US grid)
   var PHONE_CHARGE = 0.015; // kWh for one smartphone charge
   var CIRC = 2 * Math.PI * 19;
 
@@ -20,11 +23,11 @@
       use: { en: "Quick answers, light coding, rewriting.", hu: "Gyors válaszok, egyszerű kód, átfogalmazás." } },
     { id: "flash", name: "Gemini Flash", brand: "google", L: "G", tier: "eco", kwh: 0.0002, cost: 0.0001, sec: 1.3,
       use: { en: "Long documents, multimodal at high speed.", hu: "Hosszú dokumentumok, multimodális, gyors." } },
-    { id: "sonnet", name: "Claude Sonnet", brand: "anthropic", L: "A", tier: "mid", kwh: 0.001, cost: 0.003, sec: 3,
+    { id: "sonnet", name: "Claude Sonnet", brand: "anthropic", L: "A", tier: "mid", kwh: 0.0003, cost: 0.003, sec: 3,
       use: { en: "Coding, analysis, long documents.", hu: "Programozás, elemzés, hosszú dokumentumok." } },
-    { id: "gpt5", name: "GPT-5", brand: "openai", L: "O", tier: "mid", kwh: 0.001, cost: 0.002, sec: 3.5,
+    { id: "gpt5", name: "GPT-5", brand: "openai", L: "O", tier: "mid", kwh: 0.0003, cost: 0.002, sec: 3.5,
       use: { en: "Daily chat, light reasoning.", hu: "Napi beszélgetés, könnyebb érvelés." } },
-    { id: "opus", name: "Claude Opus", brand: "anthropic", L: "A", tier: "big", kwh: 0.03, cost: 0.015, sec: 12,
+    { id: "opus", name: "Claude Opus", brand: "anthropic", L: "A", tier: "big", kwh: 0.003, cost: 0.015, sec: 12,
       use: { en: "Complex research, multi-step work.", hu: "Összetett kutatás, többlépéses feladatok." } },
     { id: "local", name: "Llama / Mistral", brand: "local", L: "L", tier: "local", kwh: 0, cost: 0, sec: 2.5,
       use: { en: "Runs on your device — zero cloud energy, full privacy.", hu: "A saját eszközödön fut — nulla felhőenergia, teljes adatvédelem." } }
@@ -54,7 +57,7 @@
       install: "📲 Install app", loadDemo: "Load demo data (60 days)", reset: "Delete all my data",
       updateAvailable: "↻ Update available",
       resetConfirm: "Delete all chats and footprint data on this device?",
-      disclaimer: "Demo app: replies are simulated. Energy, time and cost are illustrative estimates per request (≈400 g CO₂/kWh). Everything is stored only on this device.",
+      disclaimer: "Demo app: replies are simulated. Energy, time and cost are illustrative per-request estimates, calibrated to OpenAI's Dec 2026 measurement (median query 0.33 Wh; ≈450 g CO₂/kWh). Everything is stored only on this device.",
       backToPack: "← Back to the wireframe pack",
       starters: [
         ["Summarize this 40-page study into 5 bullets.", "summary · efficient model is enough"],
@@ -105,7 +108,7 @@
       streakTitle: "green picks in a row 🔥", best: "Best streak: {n}", savingWeek: "You saved {s} kWh this week vs. always-Opus.",
       thisWeek: "This week", badgesTitle: "Eco badges", locked: "locked",
       bd_first: "First green pick", bd_ten: "10 green picks", bd_local: "Local model user", bd_cache: "Cache hero (5 hits)",
-      bd_week: "7-day green streak", bd_month: "30-day green streak", bd_kwh: "Saved 0.1 kWh",
+      bd_week: "7-day green streak", bd_month: "30-day green streak", bd_kwh: "Saved 10 Wh",
       days: ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
       nowWeek: "now",
       guideLink: "<b>Which model should you use?</b> Task-based guide with example prompts, a comparison table and common myths ›"
@@ -122,7 +125,7 @@
       install: "📲 Alkalmazás telepítése", loadDemo: "Demó adatok betöltése (60 nap)", reset: "Minden adatom törlése",
       updateAvailable: "↻ Frissítés elérhető",
       resetConfirm: "Törlöd az összes beszélgetést és lábnyom-adatot erről az eszközről?",
-      disclaimer: "Demó alkalmazás: a válaszok szimuláltak. Az energia, idő és költség kérésenkénti szemléltető becslés (≈400 g CO₂/kWh). Minden adat csak ezen az eszközön tárolódik.",
+      disclaimer: "Demó alkalmazás: a válaszok szimuláltak. Az energia, idő és költség kérésenkénti szemléltető becslés, az OpenAI 2026. decemberi mérésére kalibrálva (medián kérés 0,33 Wh; ≈450 g CO₂/kWh). Minden adat csak ezen az eszközön tárolódik.",
       backToPack: "← Vissza a wireframe csomaghoz",
       starters: [
         ["Foglald össze ezt a 40 oldalas tanulmányt 5 pontban.", "összefoglaló · elég a takarékos modell"],
@@ -170,7 +173,7 @@
       streakTitle: "zöld választás egymás után 🔥", best: "Legjobb széria: {n}", savingWeek: "Ezen a héten {s} kWh-t spóroltál a mindig-Opushoz képest.",
       thisWeek: "Ez a hét", badgesTitle: "Eco jelvények", locked: "zárolva",
       bd_first: "Első zöld választás", bd_ten: "10 zöld választás", bd_local: "Helyi modell használó", bd_cache: "Gyorsítótár-hős (5 találat)",
-      bd_week: "7 napos zöld széria", bd_month: "30 napos zöld széria", bd_kwh: "0,1 kWh megtakarítás",
+      bd_week: "7 napos zöld széria", bd_month: "30 napos zöld széria", bd_kwh: "10 Wh megtakarítás",
       days: ["H", "K", "Sze", "Cs", "P", "Szo", "V"],
       nowWeek: "most",
       guideLink: "<b>Melyik modellt használd?</b> Feladat-alapú útmutató példa-promptokkal, összehasonlító táblázattal és tévhitekkel ›"
@@ -253,8 +256,8 @@
     if (/(energ|kwh|co2|co₂|carbon|szén|áram)/.test(s)) {
       var rows = MODELS.map(function (x) { return "<li><b>" + x.name + "</b>: ≈ " + kwhStr(x.kwh) + " kWh" + (x.tier === "local" ? (H ? " (felhő)" : " (cloud)") : "") + "</li>"; }).join("");
       return H
-        ? "<p>Egy átlagos kérés energiaigénye nagyon függ a modell méretétől. Az EcoAI szemléltető becslései:</p><ul>" + rows + "</ul><p>A legnagyobb modell egy kérésre akár <b>300×</b> annyi energiát használhat, mint egy takarékos. Ha a feladathoz elég a kis modell, ott a legnagyobb a megtakarítás.</p>"
-        : "<p>The energy of a typical request depends heavily on model size. EcoAI's illustrative estimates:</p><ul>" + rows + "</ul><p>The largest model can use up to <b>300×</b> the energy of an efficient one per request. When the small model is good enough, that's where the biggest savings are.</p>";
+        ? "<p>Egy átlagos kérés energiaigénye nagyon függ a modell méretétől. Az EcoAI szemléltető becslései:</p><ul>" + rows + "</ul><p>A legnagyobb modell egy kérésre akár <b>30×</b> annyi energiát használhat, mint egy takarékos. Ha a feladathoz elég a kis modell, ott a legnagyobb a megtakarítás.</p>"
+        : "<p>The energy of a typical request depends heavily on model size. EcoAI's illustrative estimates:</p><ul>" + rows + "</ul><p>The largest model can use up to <b>30×</b> the energy of an efficient one per request. When the small model is good enough, that's where the biggest savings are.</p>";
     }
     if (/(shorter|make it short|rövidebb|rövidítsd)/.test(s)) {
       return H ? "<p>Rövidebben: a lényeg három mondatban — mi a kérdés, mi a fő eredmény, és mit érdemes tenni ezzel.</p>"
@@ -728,7 +731,7 @@
     var totalSaved = Math.max(0, opusEquiv(S.requests) - sum(S.requests, "kwh"));
     var B = [
       ["🌱", "bd_first", totalGreen, 1], ["⚡", "bd_ten", totalGreen, 10], ["🔒", "bd_local", localN, 1],
-      ["♻️", "bd_cache", cacheN, 5], ["📅", "bd_week", ds, 7], ["🏆", "bd_month", ds, 30], ["🌍", "bd_kwh", totalSaved, 0.1]
+      ["♻️", "bd_cache", cacheN, 5], ["📅", "bd_week", ds, 7], ["🏆", "bd_month", ds, 30], ["🌍", "bd_kwh", totalSaved, 0.01]
     ];
     $("v-streak").innerHTML =
       '<div class="card streak-hero"><div class="n">' + sN + "</div><div><b>" + t("streakTitle") + '</b></div><div class="muted" style="margin-top:6px">' +

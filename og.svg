@@ -78,13 +78,13 @@
       <circle cx="30" cy="30" r="24" fill="none" stroke="#16a34a" stroke-width="6"
               stroke-linecap="round" stroke-dasharray="150.8" stroke-dashoffset="149"
               transform="rotate(-90 30 30)"/>
-      <text x="30" y="35" font-size="13" font-weight="700" fill="#0f7a37" text-anchor="middle">1%</text>
+      <text x="30" y="35" font-size="13" font-weight="700" fill="#0f7a37" text-anchor="middle">3%</text>
     </g>
     <text x="98" y="52" font-size="18" font-weight="800" fill="#1a1d21">Greenest choice
       <tspan font-size="11" font-weight="800" fill="#0f7a37" dx="8" letter-spacing="0.5">ECO</tspan></text>
-    <text x="98" y="76" font-size="13.5" fill="#6b7280">GPT-5 mini uses ~100× less energy than</text>
+    <text x="98" y="76" font-size="13.5" fill="#6b7280">GPT-5 mini uses ~30× less energy than</text>
     <text x="98" y="96" font-size="13.5" fill="#6b7280">Claude Opus — same answer for this task.</text>
-    <text x="98" y="122" font-size="13" font-family="ui-monospace,Menlo,monospace" fill="#0f7a37">saves 0,0299 kWh ≈ 12 g CO₂</text>
+    <text x="98" y="122" font-size="13" font-family="ui-monospace,Menlo,monospace" fill="#0f7a37">saves 0,0029 kWh ≈ 1,3 g CO₂</text>
     <text x="330" y="122" font-size="16">🌿🍃🌱</text>
   </g>
 

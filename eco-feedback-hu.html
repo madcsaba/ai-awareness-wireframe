@@ -181,9 +181,9 @@
     </div>
   </div>
 
-  <div class="annot"><span class="anno-num">1</span><b>Üzenet (eco):</b> “🌿 <b>Legzöldebb választás.</b> A GPT-5 mini ~100× kevesebb energiát használ, mint a Claude Opus — ugyanaz a válasz ≈ 0,0001 kWh.” + élő megtakarítás-számláló.</div>
+  <div class="annot"><span class="anno-num">1</span><b>Üzenet (eco):</b> “🌿 <b>Legzöldebb választás.</b> A GPT-5 mini ~30× kevesebb energiát használ, mint a Claude Opus — ugyanaz a válasz ≈ 0,0001 kWh.” + élő megtakarítás-számláló.</div>
   <div class="annot"><span class="anno-num">2</span><b>Üzenet (helyi):</b> “🌿 <b>N nulla felhőenergia.</b> A helyi modell a te gépeden csinálta.”</div>
-  <div class="annot"><span class="anno-num">3</span><b>Üzenet (nehéz):</b> “⚡ Ez a legenergiaigényesebb szint (≈ 0,03 kWh). Ha szükséged van rá, jó — gyors kéréseknél <b>próbáld a kis modellt</b>.” — egy kattintásos váltás, sosem blokkol.</div>
+  <div class="annot"><span class="anno-num">3</span><b>Üzenet (nehéz):</b> “⚡ Ez a legenergiaigényesebb szint (≈ 0,003 kWh). Ha szükséged van rá, jó — gyors kéréseknél <b>próbáld a kis modellt</b>.” — egy kattintásos váltás, sosem blokkol.</div>
   <div class="annot"><span class="anno-num">4</span><b>Anatómia:</b> 3 px-es sáv → rugós becsúszás → karika a <em>legrosszabb eset energia-arányával</em> (1% = majdnem üres, „jó"-ként olvasható) → kWh/CO₂ számláló felfelé pörög → levél-robbanás (≤ 12 részecske, <code>prefers-reduced-motion</code> figyelembe véve) → 6 mp után magától bezárul.</div>
 
   <h2>Viselkedés-szabályok</h2>
@@ -218,20 +218,20 @@
 
 <script>
   const CIRC = 2 * Math.PI * 22;
-  const WORST = 0.03;                     // kWh of the heaviest tier
-  const CO2_PER_KWH = 400;                // g/kWh, EU grid mix
+  const WORST = 0.003;                    // kWh of the heaviest tier
+  const CO2_PER_KWH = 450;                // g CO₂e/kWh (OpenAI 2026: 0.15 g / 0.33 Wh)
   let streak = 4, timer, reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const VARIANTS = {
-    eco: { badge:'eco', amber:false, pct:1, energy:0.0001,
+    eco: { badge:'eco', amber:false, pct:3, energy:0.0001,
       ttl:'Legzöldebb választás',
-      msg:'<b>GPT-5 mini</b> ~100× kevesebb energiát használ, mint a Claude Opus — ugyanaz a válasz erre a feladatra.' },
-    mid: { badge:'ok', amber:false, pct:3, energy:0.001,
+      msg:'<b>GPT-5 mini</b> ~30× kevesebb energiát használ, mint a Claude Opus — ugyanaz a válasz erre a feladatra.' },
+    mid: { badge:'ok', amber:false, pct:10, energy:0.0003,
       ttl:'Jó egyensúly',
       msg:'<b>Claude Sonnet</b> — jó minőség mérsékelt számítási költségkel. Kellemes középút.' },
-    heavy:{ badge:'heads-up', amber:true, pct:100, energy:0.03,
+    heavy:{ badge:'heads-up', amber:true, pct:100, energy:0.003,
       ttl:'Energiaigényes szint',
-      msg:'<b>Claude Opus</b> ~300× több energiát használ, mint a kis modell. Nehéz feladatokra jó — gyors kéréseknél próbáld a <b>GPT-5 mini</b> modellt.' },
+      msg:'<b>Claude Opus</b> ~30× több energiát használ, mint a kis modell. Nehéz feladatokra jó — gyors kéréseknél próbáld a <b>GPT-5 mini</b> modellt.' },
   };
 
   function num(v, d=4){ return v.toFixed(d).replace('.', ','); }
@@ -259,8 +259,8 @@
       v.energy === 0
         ? '⚡ 0 kWh felhő · helyben fut · ≈ 0 g CO₂'
         : saved === 0
-          ? `uses <b>${num(v.energy)} kWh</b> ≈ ${Math.round(v.energy*CO2_PER_KWH)} g CO₂ · the heaviest tier`
-          : `felhasznál: <b>${num(v.energy)} kWh</b> · megtakarít:  <b>${num(x)} kWh</b> ≈ ${Math.round(x*CO2_PER_KWH)} g CO₂ a nagy modellhez képest`);
+          ? `felhasznál: <b>${num(v.energy)} kWh</b> ≈ ${(v.energy*CO2_PER_KWH).toFixed(1).replace('.', ',')} g CO₂ · a legnehezebb szint`
+          : `felhasznál: <b>${num(v.energy)} kWh</b> · megtakarít:  <b>${num(x)} kWh</b> ≈ ${(x*CO2_PER_KWH).toFixed(1).replace('.', ',')} g CO₂ a nagy modellhez képest`);
 
     // streak
     if (!v.amber) streak = Math.min(6, streak + 1); else streak = 0;

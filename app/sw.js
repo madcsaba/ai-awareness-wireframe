@@ -14,7 +14,7 @@
  *     stale-while-revalidate – ezek ritkán változnak, és gyorsan kell
  *     betöltődniük.
  */
-var CACHE = "ecoai-v7";
+var CACHE = "ecoai-v8";
 var SHELL = ["./", "index.html", "app.css", "app.js", "manifest.webmanifest",
   "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png", "fonts/inter-latin-wght-normal.woff2", "fonts/inter-latin-ext-wght-normal.woff2"];
 

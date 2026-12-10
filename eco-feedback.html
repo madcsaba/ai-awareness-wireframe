@@ -181,9 +181,9 @@
     </div>
   </div>
 
-  <div class="annot"><span class="anno-num">1</span><b>Message (eco):</b> “🌿 <b>Greenest choice.</b> GPT-5 mini uses ~100× less energy than Claude Opus — this reply ≈ 0,0001 kWh.” + live saving counter.</div>
+  <div class="annot"><span class="anno-num">1</span><b>Message (eco):</b> “🌿 <b>Greenest choice.</b> GPT-5 mini uses ~30× less energy than Claude Opus — this reply ≈ 0,0001 kWh.” + live saving counter.</div>
   <div class="annot"><span class="anno-num">2</span><b>Message (local):</b> “🌿 <b>Zero cloud energy.</b> Your local model did this on your own machine.”</div>
-  <div class="annot"><span class="anno-num">3</span><b>Message (heavy):</b> “⚡ This is the energy-heaviest tier (≈ 0,03 kWh). Fine when you need it — <b>try the small model</b> for quick asks.” — one-click switch, never blocking.</div>
+  <div class="annot"><span class="anno-num">3</span><b>Message (heavy):</b> “⚡ This is the energy-heaviest tier (≈ 0,003 kWh). Fine when you need it — <b>try the small model</b> for quick asks.” — one-click switch, never blocking.</div>
   <div class="annot"><span class="anno-num">4</span><b>Anatomy:</b> 3 px progress strip → spring slide-in → ring showing <em>share of worst-case energy</em> (1% = nearly empty, reads as “good”) → kWh/CO₂ counter ticking up → leaf burst (≤ 12 particles, respects <code>prefers-reduced-motion</code>) → auto-dismiss at 6 s.</div>
 
   <h2>Behaviour notes</h2>
@@ -218,20 +218,20 @@
 
 <script>
   const CIRC = 2 * Math.PI * 22;
-  const WORST = 0.03;                     // kWh of the heaviest tier
-  const CO2_PER_KWH = 400;                // g/kWh, EU grid mix
+  const WORST = 0.003;                    // kWh of the heaviest tier
+  const CO2_PER_KWH = 450;                // g CO₂e/kWh (OpenAI 2026: 0.15 g / 0.33 Wh)
   let streak = 4, timer, reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const VARIANTS = {
-    eco: { badge:'eco', amber:false, pct:1, energy:0.0001,
+    eco: { badge:'eco', amber:false, pct:3, energy:0.0001,
       ttl:'Greenest choice',
-      msg:'<b>GPT-5 mini</b> uses ~100× less energy than Claude Opus — same answer for this task.' },
-    mid: { badge:'ok', amber:false, pct:3, energy:0.001,
+      msg:'<b>GPT-5 mini</b> uses ~30× less energy than Claude Opus — same answer for this task.' },
+    mid: { badge:'ok', amber:false, pct:10, energy:0.0003,
       ttl:'Good balance',
       msg:'<b>Claude Sonnet</b> — solid quality at a moderate compute cost. Nice middle ground.' },
-    heavy:{ badge:'heads-up', amber:true, pct:100, energy:0.03,
+    heavy:{ badge:'heads-up', amber:true, pct:100, energy:0.003,
       ttl:'Energy-heavy tier',
-      msg:'<b>Claude Opus</b> draws ~300× more energy than the small model. Great for hard tasks — for quick asks, try <b>GPT-5 mini</b>.' },
+      msg:'<b>Claude Opus</b> draws ~30× more energy than the small model. Great for hard tasks — for quick asks, try <b>GPT-5 mini</b>.' },
   };
 
   function num(v, d=4){ return v.toFixed(d).replace('.', ','); }
@@ -259,8 +259,8 @@
       v.energy === 0
         ? '⚡ 0 kWh cloud · on-device · ≈ 0 g CO₂'
         : saved === 0
-          ? `uses <b>${num(v.energy)} kWh</b> ≈ ${Math.round(v.energy*CO2_PER_KWH)} g CO₂ · the heaviest tier`
-          : `uses <b>${num(v.energy)} kWh</b> · saves <b>${num(x)} kWh</b> ≈ ${Math.round(x*CO2_PER_KWH)} g CO₂ vs. the large model`);
+          ? `uses <b>${num(v.energy)} kWh</b> ≈ ${(v.energy*CO2_PER_KWH).toFixed(1).replace('.', ',')} g CO₂ · the heaviest tier`
+          : `uses <b>${num(v.energy)} kWh</b> · saves <b>${num(x)} kWh</b> ≈ ${(x*CO2_PER_KWH).toFixed(1).replace('.', ',')} g CO₂ vs. the large model`);
 
     // streak
     if (!v.amber) streak = Math.min(6, streak + 1); else streak = 0;

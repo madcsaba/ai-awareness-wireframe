@@ -27,7 +27,7 @@ model choice, energy-cost feedback, nudging, a mobile app and a campaign.*
 | `the-weight-of-a-click.html`, `powering-intelligence.html` | Kampányoldalak (átvett) / Campaign pages | EN |
 | `social-graphic/`, `one-pager/` | Dizájn-export, referencia / Design exports | EN |
 
-Az energia- és megtakarítási számok szemléltető becslések. / *Energy and savings figures are illustrative estimates.*
+Az energia- és megtakarítási számok szemléltető becslések, 2026 decemberétől az OpenAI mérésére kalibrálva (Chun et al.: „Inference Water and Energy Use”, 2026.12.09: medián ChatGPT/Codex-kérés 0,33 Wh, átlag 2,9 Wh, 0,15 g CO₂e; víz: 0,002 ml helyben + 0,91 ml az áramtermelésnél). Kérésenként: mini ≈ 0,1 Wh, közepes ≈ 0,3 Wh, nagy/érvelő ≈ 3 Wh; ≈ 450 g CO₂/kWh. / *Energy and savings figures are illustrative estimates, calibrated since December 2026 to OpenAI's measurement (median ChatGPT/Codex query 0.33 Wh, mean 2.9 Wh, 0.15 g CO₂e; water 0.002 ml on site + 0.91 ml at power plants). Per request: mini ≈ 0.1 Wh, mid ≈ 0.3 Wh, large/reasoning ≈ 3 Wh; ≈ 450 g CO₂/kWh.*
 
 ## Futtatás / Run locally
 

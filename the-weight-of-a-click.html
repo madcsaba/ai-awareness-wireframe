@@ -195,7 +195,7 @@
           <div class="flex items-center gap-2">
             <span class="text-xs font-medium text-ink-400">Energy</span>
             <div class="flex flex-col gap-0.5">
-              <span id="meterWh" class="font-mono font-semibold text-xs text-ink-900 leading-none">0.20 Wh</span>
+              <span id="meterWh" class="font-mono font-semibold text-xs text-ink-900 leading-none">0.33 Wh</span>
               <div class="w-16 h-1 bg-paper-300 rounded-full overflow-hidden">
                 <div id="meterWhBar" class="h-full bg-sage-700 smooth-ease" style="width: 8%"></div>
               </div>
@@ -207,14 +207,14 @@
           <!-- Water (ml) -->
           <div class="flex items-center gap-1.5">
             <span class="text-xs font-medium text-ink-400">Water</span>
-            <span id="meterWater" class="font-mono font-semibold text-xs text-slateBlue-600">5 ml</span>
+            <span id="meterWater" class="font-mono font-semibold text-xs text-slateBlue-600">~1 ml</span>
           </div>
 
           <div class="h-4 w-px bg-paper-300 hidden sm:block"></div>
 
           <!-- Real-World Scale Pill -->
           <span id="meterEquiv" class="hidden sm:inline-block px-2 py-0.5 rounded-md text-[11px] font-semibold bg-sage-50 text-sage-700 border border-sage-100 smooth-ease">
-            1 LED blink
+            2 min of LED light
           </span>
         </div>
 
@@ -420,8 +420,8 @@
                   </h3>
                 </div>
                 <div class="text-right font-mono">
-                  <div class="text-base font-semibold text-terracotta-600">~5.0 Wh</div>
-                  <div class="text-[11px] text-ink-400">~45 ml water</div>
+                  <div class="text-base font-semibold text-terracotta-600">~3.0 Wh</div>
+                  <div class="text-[11px] text-ink-400">~9 ml water</div>
                 </div>
               </div>
 
@@ -472,8 +472,8 @@
                   </h3>
                 </div>
                 <div class="text-right font-mono">
-                  <div class="text-base font-semibold text-sage-700">~0.15 Wh</div>
-                  <div class="text-[11px] text-ink-400">0–2 ml water</div>
+                  <div class="text-base font-semibold text-sage-700">~0.1 Wh</div>
+                  <div class="text-[11px] text-ink-400">~0.3 ml water</div>
                 </div>
               </div>
 
@@ -514,7 +514,7 @@
           
           <div class="flex items-center justify-between">
             <span class="text-xs font-medium text-ink-500">Select an output format below to inspect its real-world resource cost:</span>
-            <span class="text-[11px] font-mono text-ink-400">1× → 15× → 425× scale</span>
+            <span class="text-[11px] font-mono text-ink-400">1× → 9× → 260× scale</span>
           </div>
 
           <!-- 3 Editorial Podium Cards -->
@@ -526,7 +526,7 @@
                 <span class="px-2 py-0.5 rounded text-[10px] font-mono font-semibold uppercase bg-sage-50 text-sage-700 border border-sage-100">
                   01 · Short Text
                 </span>
-                <span class="font-mono font-semibold text-sm text-sage-700">~0.2 Wh</span>
+                <span class="font-mono font-semibold text-sm text-sage-700">~0.33 Wh</span>
               </div>
 
               <div class="my-auto flex flex-col items-center text-center gap-2 py-1">
@@ -539,12 +539,12 @@
                 </svg>
                 <h3 class="font-serif font-semibold text-base text-ink-900">A Few Seconds of Light</h3>
                 <p class="text-xs text-ink-500 leading-relaxed">
-                  A concise text reply consumes roughly the same energy as an <strong class="text-ink-900">LED bulb shining for a few seconds</strong>.
+                  A concise text reply consumes roughly the same energy as an <strong class="text-ink-900">LED bulb shining for about two minutes</strong>.
                 </p>
               </div>
 
               <div class="text-[11px] font-mono text-center py-1 rounded-lg bg-paper-100 text-ink-500 border border-paper-200">
-                ~5 ml cooling water
+                ~1 ml water
               </div>
             </div>
 
@@ -572,12 +572,12 @@
                 </svg>
                 <h3 class="font-serif font-semibold text-base text-ink-900">Phone Charge & Cooling Water</h3>
                 <p class="text-xs text-ink-500 leading-relaxed">
-                  Generating one image equals <strong class="text-ink-900">charging a phone by 25%</strong> plus a small glass of evaporated water.
+                  Generating one image equals <strong class="text-ink-900">charging a phone by 25%</strong> plus about two teaspoons of water.
                 </p>
               </div>
 
               <div class="text-[11px] font-mono text-center py-1 rounded-lg bg-slateBlue-50/70 text-slateBlue-700 border border-slateBlue-100">
-                ~35 ml water · 15× text energy
+                ~9 ml water · 9× text energy
               </div>
             </div>
 
@@ -613,7 +613,7 @@
               </div>
 
               <div class="text-[11px] font-mono text-center py-1 rounded-lg bg-terracotta-50 text-terracotta-700 border border-terracotta-100 font-semibold">
-                ~300 ml water · 425× text energy
+                ~250 ml water · 260× text energy
               </div>
             </div>
 
@@ -752,8 +752,8 @@
             <div class="bg-white border border-paper-300 rounded-xl p-3 flex items-center justify-between gap-3">
               <div>
                 <div class="text-[10px] font-mono uppercase text-ink-400">Single Query Cost</div>
-                <div id="simSingleCost" class="font-mono font-semibold text-sm sm:text-base text-sage-700">0.12 Wh · 0 ml H₂O</div>
-                <div id="simAnnualEquiv" class="text-[11px] text-ink-500 mt-0.5">Annual: ~0.66 kWh (33 km e-scooter range)</div>
+                <div id="simSingleCost" class="font-mono font-semibold text-sm sm:text-base text-sage-700">0.08 Wh · 0 ml H₂O</div>
+                <div id="simAnnualEquiv" class="text-[11px] text-ink-500 mt-0.5">Annual: ~0.4 kWh (22 km e-scooter range)</div>
               </div>
               <div class="text-right">
                 <span id="simRatingBadge" class="inline-block px-2.5 py-1 rounded-full text-xs font-semibold bg-sage-50 text-sage-700 border border-sage-100">
@@ -761,6 +761,7 @@
                 </span>
               </div>
             </div>
+            <p class="text-[10px] leading-snug text-ink-400">Text figures follow OpenAI’s Dec 2026 measurement (median ChatGPT query 0.33 Wh; water ≈ 3 ml/Wh incl. power plants, only 0.002 ml on site). Image and video: published estimates.</p>
           </div>
 
           <!-- Right Column: Campaign Discussion & Pledge Poll -->
@@ -898,13 +899,13 @@
         <div class="p-4 rounded-2xl bg-paper-100 border border-paper-200">
           <div class="font-mono font-semibold text-xs text-terracotta-600 uppercase mb-1">Scene 02 (0:08 – 0:22) · A Mining Truck for a Croissant? (Model Sizing)</div>
           <p class="text-ink-900"><strong>Voiceover:</strong> “How much energy it uses depends on your choices. Using a massive frontier reasoning model to rewrite a three-sentence email is like driving a forty-ton mining truck to the bakery for a single croissant. A compact or local model gets the same job done using thirty times less power.”</p>
-          <p class="text-xs text-ink-400 mt-1"><strong>Visual & Audio:</strong> Split 16:9 comparison: 40-ton terracotta dump truck (~5.0 Wh) vs. sage-green electric bicycle (~0.15 Wh).</p>
+          <p class="text-xs text-ink-400 mt-1"><strong>Visual & Audio:</strong> Split 16:9 comparison: 40-ton terracotta dump truck (~3.0 Wh) vs. sage-green electric bicycle (~0.1 Wh).</p>
         </div>
 
         <div class="p-4 rounded-2xl bg-paper-100 border border-paper-200">
           <div class="font-mono font-semibold text-xs text-slateBlue-600 uppercase mb-1">Scene 03 (0:22 – 0:36) · The Modality Escalator (Text vs. Image vs. Video)</div>
-          <p class="text-ink-900"><strong>Voiceover:</strong> “Output format matters even more. A short text reply barely equals a few seconds of an LED bulb. Generating a single image takes a quarter of a phone charge and a small glass of cooling water. And a five-second AI video uses enough electricity to ride an e-scooter for over four kilometers.”</p>
-          <p class="text-xs text-ink-400 mt-1"><strong>Visual & Audio:</strong> Three rising editorial podiums: 0.2 Wh (LED) → 3.0 Wh (Phone + Water Glass) → 85 Wh (4.2 km E-Scooter).</p>
+          <p class="text-ink-900"><strong>Voiceover:</strong> “Output format matters even more. A short text reply equals about two minutes of an LED bulb. Generating a single image takes a quarter of a phone charge and about two teaspoons of water. And a five-second AI video uses enough electricity to ride an e-scooter for over four kilometers.”</p>
+          <p class="text-xs text-ink-400 mt-1"><strong>Visual & Audio:</strong> Three rising editorial podiums: 0.33 Wh (LED) → 3.0 Wh (Phone + 2 tsp water) → 85 Wh (4.2 km E-Scooter).</p>
         </div>
 
         <div class="p-4 rounded-2xl bg-paper-100 border border-paper-200">
@@ -945,10 +946,10 @@
         timecode: '0:00 – 0:08 · Physical Infrastructure',
         title: 'The Cloud is Made of Steel, Water & Power',
         subtitle: '“When you press Enter, your question doesn’t vanish into thin air. A single message on your screen spins up cooling fans and water towers inside physical data centers.”',
-        wh: '0.20 Wh',
+        wh: '0.33 Wh',
         whPct: 8,
-        water: '5 ml',
-        equiv: '1 LED blink',
+        water: '~1 ml',
+        equiv: '2 min of LED light',
         tone: 'sage'
       },
       {
@@ -959,9 +960,9 @@
         timecode: '0:08 – 0:22 · Right-Sizing Models',
         title: 'A Mining Truck for a Croissant?',
         subtitle: '“Using a massive frontier reasoning model to rewrite a three-sentence email is like driving a forty-ton mining truck to the bakery for a single croissant. A compact or local model uses thirty times less power.”',
-        wh: '0.15 vs 5.0 Wh',
+        wh: '0.1 vs 3.0 Wh',
         whPct: 22,
-        water: '0 vs 45 ml',
+        water: '0.3 vs 9 ml',
         equiv: '30× energy saving',
         tone: 'sage'
       },
@@ -972,10 +973,10 @@
         stepLabel: 'SCENE 03 / 05',
         timecode: '0:22 – 0:36 · Output Modality',
         title: 'The Modality Escalator: Text vs. Image vs. Video',
-        subtitle: '“A short text reply barely equals a few seconds of an LED bulb. One generated image takes a quarter of a phone charge and a glass of cooling water. A five-second AI video could power an e-scooter for over four kilometers.”',
+        subtitle: '“A short text reply equals about two minutes of an LED bulb. One generated image takes a quarter of a phone charge and about two teaspoons of water. A five-second AI video could power an e-scooter for over four kilometers.”',
         wh: '85.0 Wh',
         whPct: 95,
-        water: '300 ml',
+        water: '250 ml',
         equiv: '4.2 km on e-scooter',
         tone: 'terracotta'
       },
@@ -989,7 +990,7 @@
         subtitle: '“AI has no memory—on every turn, it re-reads the entire conversation from the beginning. Sending a separate ‘Thank you!’ at the end of a long thread forces the server to recalculate the whole mountain of text.”',
         wh: '1.1 → 4.8 Wh',
         whPct: 48,
-        water: '55 ml',
+        water: '14 ml',
         equiv: 'Full context re-read',
         tone: 'slate'
       },
@@ -1001,7 +1002,7 @@
         timecode: '0:48 – 1:00 · Campaign Call to Action',
         title: 'Your Daily Impact Simulator & Campaign Pledge',
         subtitle: '“Mindful AI isn’t about giving up technology—it’s about proportion. Right-size your model for routine work, write complete prompts upfront, and generate video only when it truly counts.”',
-        wh: '0.12 Wh',
+        wh: '0.08 Wh',
         whPct: 6,
         water: '0 ml',
         equiv: 'Mindful AI Habit',
@@ -1147,9 +1148,9 @@
       fan2.classList.replace('fan-calm', 'fan-active');
       fiber.classList.replace('fiber-stream', 'fiber-stream-fast');
 
-      const wh = (scene1Count * 0.2).toFixed(2) + ' Wh';
-      const water = (scene1Count * 5) + ' ml';
-      updateTelemetry(wh, Math.min(45, scene1Count * 8), water, `${scene1Count} LED blinks`, 'slate');
+      const wh = (scene1Count * 0.33).toFixed(2) + ' Wh';
+      const water = (scene1Count * 0.9).toFixed(1) + ' ml';
+      updateTelemetry(wh, Math.min(45, scene1Count * 8), water, `${scene1Count * 2} min of LED light`, 'slate');
 
       document.getElementById('scene1ClickStatus').textContent =
         `${scene1Count} prompts sent · Cumulative draw: ${wh}, ${water} water`;
@@ -1166,21 +1167,21 @@
       playGentleSound('low');
       document.getElementById('cardTruck').className = 'rounded-2xl bg-white border-2 border-terracotta-600 p-4 flex flex-col justify-between shadow-md smooth-ease';
       document.getElementById('cardBike').className = 'rounded-2xl bg-white border-2 border-paper-300 p-4 flex flex-col justify-between smooth-ease';
-      updateTelemetry('5.00 Wh', 55, '45 ml', '40t Mining Truck load', 'terracotta');
+      updateTelemetry('3.00 Wh', 55, '9 ml', '40t Mining Truck load', 'terracotta');
     });
 
     document.getElementById('btnSelectBike').addEventListener('click', () => {
       playGentleSound('chime');
       document.getElementById('cardBike').className = 'rounded-2xl bg-white border-2 border-sage-700 p-4 flex flex-col justify-between shadow-md smooth-ease';
       document.getElementById('cardTruck').className = 'rounded-2xl bg-white border-2 border-paper-300 p-4 flex flex-col justify-between smooth-ease';
-      updateTelemetry('0.15 Wh', 6, '0–2 ml', '30× energy saving', 'sage');
+      updateTelemetry('0.10 Wh', 6, '0.3 ml', '30× energy saving', 'sage');
     });
 
     // SCENE 3: Modality Podium Selector
     const MODALITY_STEPS = [
-      { wh: '0.20 Wh', pct: 8, water: '5 ml', equiv: '1 LED blink', tone: 'sage', border: 'border-sage-700' },
-      { wh: '3.00 Wh', pct: 38, water: '35 ml', equiv: '25% phone charge + 1 glass H₂O', tone: 'slate', border: 'border-slateBlue-600' },
-      { wh: '85.0 Wh', pct: 96, water: '300 ml', equiv: '4.2 km on an e-scooter', tone: 'terracotta', border: 'border-terracotta-600' }
+      { wh: '0.33 Wh', pct: 8, water: '1 ml', equiv: '2 min of LED light', tone: 'sage', border: 'border-sage-700' },
+      { wh: '3.00 Wh', pct: 38, water: '9 ml', equiv: '25% phone charge + 2 tsp H₂O', tone: 'slate', border: 'border-slateBlue-600' },
+      { wh: '85.0 Wh', pct: 96, water: '250 ml', equiv: '4.2 km on an e-scooter', tone: 'terracotta', border: 'border-terracotta-600' }
     ];
 
     window.selectModalityStep = function(idx) {
@@ -1212,7 +1213,7 @@
       extraBlock.classList.add('block-drop');
 
       const wh = thanksAdded ? '5.60 Wh' : '2.10 Wh';
-      updateTelemetry(wh, thanksAdded ? 65 : 28, thanksAdded ? '65 ml' : '24 ml', `${contextTurns} context turns`, 'slate');
+      updateTelemetry(wh, thanksAdded ? 65 : 28, thanksAdded ? '17 ml' : '6 ml', `${contextTurns} context turns`, 'slate');
       document.getElementById('backpackStatusText').textContent =
         `Active context: 4 turns (~3,300 tokens) · Load: ${wh}`;
     });
@@ -1228,7 +1229,7 @@
       document.getElementById('robotEyeL').setAttribute('fill', '#FDF0EC');
       document.getElementById('robotEyeR').setAttribute('fill', '#FDF0EC');
 
-      updateTelemetry('4.80 Wh', 58, '55 ml', 'Re-reading 4,000 tokens!', 'terracotta');
+      updateTelemetry('4.80 Wh', 58, '14 ml', 'Re-reading 4,000 tokens!', 'terracotta');
       document.getElementById('backpackStatusText').textContent =
         'Separate “Thanks!” sent: Server re-processed all 4,000 prior tokens (4.80 Wh).';
     });
@@ -1242,7 +1243,7 @@
       document.getElementById('robotEyeL').setAttribute('fill', '#E8F3EE');
       document.getElementById('robotEyeR').setAttribute('fill', '#E8F3EE');
 
-      updateTelemetry('0.35 Wh', 10, '4 ml', 'Fresh, concise context', 'sage');
+      updateTelemetry('0.35 Wh', 10, '1 ml', 'Fresh, concise context', 'sage');
       document.getElementById('backpackStatusText').textContent =
         'Fresh thread started · Combined prompt (~400 tokens) · Load: 0.35 Wh';
     });
@@ -1275,20 +1276,20 @@
       });
 
       // Compute single query cost
-      let baseWh = 0.15;
-      if (simState.task === 'text') baseWh = 0.15;
+      let baseWh = 0.1;
+      if (simState.task === 'text') baseWh = 0.1;
       if (simState.task === 'image') baseWh = 2.8;
       if (simState.task === 'video') baseWh = 55.0;
 
       let modelFactor = 1.0;
       if (simState.model === 'local') modelFactor = 0.8;
-      if (simState.model === 'compact') modelFactor = 1.4;
-      if (simState.model === 'giant') modelFactor = simState.task === 'video' ? 1.6 : 7.5;
+      if (simState.model === 'compact') modelFactor = 1.0;
+      if (simState.model === 'giant') modelFactor = simState.task === 'text' ? 30 : 1.6;
 
       const habitFactor = simState.habit === 'chatty' ? 2.6 : 1.0;
 
       const singleWh = baseWh * modelFactor * habitFactor;
-      const singleWater = simState.model === 'local' ? 0 : Math.round(singleWh * 11);
+      const singleWater = simState.model === 'local' ? 0 : +(singleWh * 3).toFixed(singleWh * 3 < 10 ? 1 : 0); // ≈ 3 ml/Wh (OpenAI 2026: on-site + power-plant water)
 
       // Annual (15 queries/day * 365 = 5,475 queries/year)
       const annualKwh = ((singleWh * 5475) / 1000).toFixed(1);

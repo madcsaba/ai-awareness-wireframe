@@ -128,13 +128,13 @@
             <span class="dot mid"></span>
             <div><b>Közepes modell</b><span class="tag">Kiegyensúlyozott</span>
               <p>Napi chat, kód, jó minőség megfizethető számításigény mellett.</p></div>
-            <span class="eco">≈ 0,001 kWh</span>
+            <span class="eco">≈ 0,0003 kWh</span>
           </div>
           <div class="m" onclick="pick(this,'big','Nagy · mély gondolkodás','big')">
             <span class="dot big"></span>
             <div><b>Nagy modell + gondolkodás</b>
               <p>Összetett elemzés, hosszú kontextus, kutatás. Lassú, drága, magas energia.</p></div>
-            <span class="eco">≈ 0,02 kWh</span>
+            <span class="eco">≈ 0,002 kWh</span>
           </div>
         </div>
       </div>
@@ -152,8 +152,8 @@
     <div class="hintline">
       <span>⏱ Becsült válasz: <b id="estTime">~3 mp</b></span>
       <span>💰 Becsült költség: <b id="estCost">≈ $0,0004</b></span>
-      <span>⚡ Energia: <b id="estEnergy">≈ 0,001 kWh</b></span>
-      <span style="color:var(--green)">🌿 ~10× kevesebb, mint a nagy modell</span>
+      <span>⚡ Energia: <b id="estEnergy">≈ 0,0003 kWh</b></span>
+      <span style="color:var(--green)">🌿 ~30× kevesebb, mint a nagy modell</span>
     </div>
   </div>
 
@@ -186,7 +186,7 @@
     <div class="chips">
       <span class="chip"><span class="dot mid"></span> Közepes modell · 1,2 s</span>
       <span class="chip">⚡ <b>0,0009 kWh</b></span>
-      <span class="chip eco">🌿 840 token · ~0,3 g CO₂</span>
+      <span class="chip eco">🌿 840 token · ~0,05 g CO₂</span>
       <span class="chip">cache: <b>hit</b> (72% olcsóbb)</span>
       <span style="flex:1"></span>
       <button class="btn-ghost" onclick="document.getElementById('alt').hidden=!document.getElementById('alt').hidden">Másik modellel újra</button>
@@ -194,7 +194,7 @@
     </div>
 
     <div class="contrast" id="alt" hidden>
-      💡 <b>Hasonlat:</b> ugyanez a feladat a nagy modellel <b>≈ 0,02 kWh</b> és <b>≈ 18 mp</b> lett volna.
+      💡 <b>Hasonlat:</b> ugyanez a feladat a nagy modellel <b>≈ 0,002 kWh</b> és <b>≈ 18 mp</b> lett volna.
       <button class="btn-ghost" style="margin-left:8px">Futtasd naggyal</button>
     </div>
   </div>
@@ -251,8 +251,8 @@
         <div style="font-size:12.5px;color:var(--dim)">Napló (átláthatóság)</div>
         <div style="font-family:var(--mono);font-size:12.5px;margin-top:6px;color:var(--dim)">
           14:02 · kis · 0,0001 kWh<br>
-          14:05 · közepes · 0,001 kWh<br>
-          14:09 · nagy · 0,02 kWh
+          14:05 · közepes · 0,0003 kWh<br>
+          14:09 · nagy · 0,002 kWh
         </div>
       </div>
     </div>
@@ -265,7 +265,7 @@
       <b>Saját lábnyomod (30 nap)</b>
       <div class="track" style="margin-top:12px"><i class="seg-a" style="width:54%"></i><i class="seg-b" style="width:31%"></i><i class="seg-c" style="width:15%"></i></div>
       <div class="legend"><span><i class="seg-a"></i>54% kis</span><span><i class="seg-b"></i>31% közepes</span><span><i class="seg-c"></i>15% nagy</span></div>
-      <div style="margin-top:12px;font-family:var(--mono);font-size:13px">≈ 0,41 kWh · ≈ 170 g CO₂</div>
+      <div style="margin-top:12px;font-family:var(--mono);font-size:13px">≈ 0,041 kWh · ≈ 18 g CO₂</div>
     </div>
     <div class="card">
       <b>Javaslatok</b>
@@ -290,8 +290,8 @@
 
     const est = {
       small: ['~1 mp','≈ $0,0001','≈ 0,0001 kWh'],
-      mid:   ['~3 mp','≈ $0,0004','≈ 0,001 kWh'],
-      big:   ['~18 mp','≈ $0,06','≈ 0,02 kWh'],
+      mid:   ['~3 mp','≈ $0,0004','≈ 0,0003 kWh'],
+      big:   ['~18 mp','≈ $0,06','≈ 0,002 kWh'],
     }[dotCls];
     document.getElementById('estTime').textContent = est[0];
     document.getElementById('estCost').textContent = est[1];

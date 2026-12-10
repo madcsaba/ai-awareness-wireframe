@@ -195,7 +195,7 @@
           <div class="flex items-center gap-2">
             <span class="text-xs font-medium text-ink-400">Energia</span>
             <div class="flex flex-col gap-0.5">
-              <span id="meterWh" class="font-mono font-semibold text-xs text-ink-900 leading-none">0.20 Wh</span>
+              <span id="meterWh" class="font-mono font-semibold text-xs text-ink-900 leading-none">0.33 Wh</span>
               <div class="w-16 h-1 bg-paper-300 rounded-full overflow-hidden">
                 <div id="meterWhBar" class="h-full bg-sage-700 smooth-ease" style="width: 8%"></div>
               </div>
@@ -207,14 +207,14 @@
           <!-- Water (ml) -->
           <div class="flex items-center gap-1.5">
             <span class="text-xs font-medium text-ink-400">Víz</span>
-            <span id="meterWater" class="font-mono font-semibold text-xs text-slateBlue-600">5 ml</span>
+            <span id="meterWater" class="font-mono font-semibold text-xs text-slateBlue-600">~1 ml</span>
           </div>
 
           <div class="h-4 w-px bg-paper-300 hidden sm:block"></div>
 
           <!-- Real-World Scale Pill -->
           <span id="meterEquiv" class="hidden sm:inline-block px-2 py-0.5 rounded-md text-[11px] font-semibold bg-sage-50 text-sage-700 border border-sage-100 smooth-ease">
-            1 LED-felvillanás
+            2 perc LED-fény
           </span>
         </div>
 
@@ -420,8 +420,8 @@
                   </h3>
                 </div>
                 <div class="text-right font-mono">
-                  <div class="text-base font-semibold text-terracotta-600">~5.0 Wh</div>
-                  <div class="text-[11px] text-ink-400">~45 ml víz</div>
+                  <div class="text-base font-semibold text-terracotta-600">~3.0 Wh</div>
+                  <div class="text-[11px] text-ink-400">~9 ml víz</div>
                 </div>
               </div>
 
@@ -472,8 +472,8 @@
                   </h3>
                 </div>
                 <div class="text-right font-mono">
-                  <div class="text-base font-semibold text-sage-700">~0.15 Wh</div>
-                  <div class="text-[11px] text-ink-400">0–2 ml víz</div>
+                  <div class="text-base font-semibold text-sage-700">~0.1 Wh</div>
+                  <div class="text-[11px] text-ink-400">~0,3 ml víz</div>
                 </div>
               </div>
 
@@ -514,7 +514,7 @@
           
           <div class="flex items-center justify-between">
             <span class="text-xs font-medium text-ink-500">Válassz kimeneti formátumot alul, és nézd meg a valódi erőforrásköltségét:</span>
-            <span class="text-[11px] font-mono text-ink-400">1× → 15× → 425× lépték</span>
+            <span class="text-[11px] font-mono text-ink-400">1× → 9× → 260× lépték</span>
           </div>
 
           <!-- 3 Editorial Podium Cards -->
@@ -526,7 +526,7 @@
                 <span class="px-2 py-0.5 rounded text-[10px] font-mono font-semibold uppercase bg-sage-50 text-sage-700 border border-sage-100">
                   01 · Rövid szöveg
                 </span>
-                <span class="font-mono font-semibold text-sm text-sage-700">~0.2 Wh</span>
+                <span class="font-mono font-semibold text-sm text-sage-700">~0.33 Wh</span>
               </div>
 
               <div class="my-auto flex flex-col items-center text-center gap-2 py-1">
@@ -539,12 +539,12 @@
                 </svg>
                 <h3 class="font-serif font-semibold text-base text-ink-900">Néhány másodpercnyi fény</h3>
                 <p class="text-xs text-ink-500 leading-relaxed">
-                  Egy tömör szöveges válasz kb. annyi energiát használ, mint egy <strong class="text-ink-900">LED-izzó néhány másodpercnyi világítása</strong>.
+                  Egy tömör szöveges válasz kb. annyi energiát használ, mint egy <strong class="text-ink-900">LED-izzó nagyjából kétperces világítása</strong>.
                 </p>
               </div>
 
               <div class="text-[11px] font-mono text-center py-1 rounded-lg bg-paper-100 text-ink-500 border border-paper-200">
-                ~5 ml hűtővíz
+                ~1 ml víz
               </div>
             </div>
 
@@ -572,12 +572,12 @@
                 </svg>
                 <h3 class="font-serif font-semibold text-base text-ink-900">Telefontöltés és hűtővíz</h3>
                 <p class="text-xs text-ink-500 leading-relaxed">
-                  Egy kép generálása annyi, mint egy telefon <strong class="text-ink-900">25%-os feltöltése</strong>, plusz egy kis pohár elpárologtatott víz.
+                  Egy kép generálása annyi, mint egy telefon <strong class="text-ink-900">25%-os feltöltése</strong>, plusz kb. két teáskanálnyi víz.
                 </p>
               </div>
 
               <div class="text-[11px] font-mono text-center py-1 rounded-lg bg-slateBlue-50/70 text-slateBlue-700 border border-slateBlue-100">
-                ~35 ml víz · 15-ször annyi, mint a szöveg
+                ~9 ml víz · 9-szer annyi, mint a szöveg
               </div>
             </div>
 
@@ -613,7 +613,7 @@
               </div>
 
               <div class="text-[11px] font-mono text-center py-1 rounded-lg bg-terracotta-50 text-terracotta-700 border border-terracotta-100 font-semibold">
-                ~300 ml víz · 425-ször annyi, mint a szöveg
+                ~250 ml víz · 260-szor annyi, mint a szöveg
               </div>
             </div>
 
@@ -752,8 +752,8 @@
             <div class="bg-white border border-paper-300 rounded-xl p-3 flex items-center justify-between gap-3">
               <div>
                 <div class="text-[10px] font-mono uppercase text-ink-400">Egy kérdés költsége</div>
-                <div id="simSingleCost" class="font-mono font-semibold text-sm sm:text-base text-sage-700">0.12 Wh · 0 ml H₂O</div>
-                <div id="simAnnualEquiv" class="text-[11px] text-ink-500 mt-0.5">Évente: ~0,66 kWh (33 km e-roller hatótáv)</div>
+                <div id="simSingleCost" class="font-mono font-semibold text-sm sm:text-base text-sage-700">0.08 Wh · 0 ml H₂O</div>
+                <div id="simAnnualEquiv" class="text-[11px] text-ink-500 mt-0.5">Évente: ~0,4 kWh (22 km e-roller hatótáv)</div>
               </div>
               <div class="text-right">
                 <span id="simRatingBadge" class="inline-block px-2.5 py-1 rounded-full text-xs font-semibold bg-sage-50 text-sage-700 border border-sage-100">
@@ -761,6 +761,7 @@
                 </span>
               </div>
             </div>
+            <p class="text-[10px] leading-snug text-ink-400">A szöveges értékek az OpenAI 2026. decemberi mérését követik (medián ChatGPT-kérés 0,33 Wh; víz ≈ 3 ml/Wh az erőművekkel együtt, helyben csak 0,002 ml). Kép és videó: közzétett becslések.</p>
           </div>
 
           <!-- Right Column: Campaign Discussion & Pledge Poll -->
@@ -898,13 +899,13 @@
         <div class="p-4 rounded-2xl bg-paper-100 border border-paper-200">
           <div class="font-mono font-semibold text-xs text-terracotta-600 uppercase mb-1">2. jelenet (0:08 – 0:22) · Bányászkamion egy croissant-ért? (Modellméretezés)</div>
           <p class="text-ink-900"><strong>Narráció:</strong> „Hogy mennyi energiát használ, a te döntéseden múlik. Egy hatalmas, csúcskategóriás érvelő modellt használni egy háromsoros e-mail átírásához olyan, mint egy 40 tonnás bányászkamionnal menni a pékségbe egyetlen croissant-ért. Egy kompakt vagy helyi modell ugyanazt a munkát harmincszor kevesebb árammal végzi el.”</p>
-          <p class="text-xs text-ink-400 mt-1"><strong>Kép és hang:</strong> Osztott 16:9 összehasonlítás: 40 tonnás terrakotta billenős teherautó (~5,0 Wh) kontra zöld elektromos kerékpár (~0,15 Wh).</p>
+          <p class="text-xs text-ink-400 mt-1"><strong>Kép és hang:</strong> Osztott 16:9 összehasonlítás: 40 tonnás terrakotta billenős teherautó (~3,0 Wh) kontra zöld elektromos kerékpár (~0,1 Wh).</p>
         </div>
 
         <div class="p-4 rounded-2xl bg-paper-100 border border-paper-200">
           <div class="font-mono font-semibold text-xs text-slateBlue-600 uppercase mb-1">3. jelenet (0:22 – 0:36) · A formátum-lépcső (szöveg vs. kép vs. videó)</div>
-          <p class="text-ink-900"><strong>Narráció:</strong> „A kimeneti formátum még inkább számít. Egy rövid szöveges válasz alig több, mint néhány másodpercnyi LED-fény. Egyetlen kép generálása egy telefon negyedrésznyi töltését és egy kis pohár hűtővizet jelent. Egy ötmásodperces AI-videó pedig annyi áramot használ, hogy egy e-rollerrel több mint négy kilométert lehetne megtenni.”</p>
-          <p class="text-xs text-ink-400 mt-1"><strong>Kép és hang:</strong> Három emelkedő pódium: 0,2 Wh (LED) → 3,0 Wh (telefon + pohár víz) → 85 Wh (4,2 km e-roller).</p>
+          <p class="text-ink-900"><strong>Narráció:</strong> „A kimeneti formátum még inkább számít. Egy rövid szöveges válasz nagyjából két percnyi LED-fény. Egyetlen kép generálása egy telefon negyedrésznyi töltését és kb. két teáskanálnyi vizet jelent. Egy ötmásodperces AI-videó pedig annyi áramot használ, hogy egy e-rollerrel több mint négy kilométert lehetne megtenni.”</p>
+          <p class="text-xs text-ink-400 mt-1"><strong>Kép és hang:</strong> Három emelkedő pódium: 0,33 Wh (LED) → 3,0 Wh (telefon + 2 teáskanál víz) → 85 Wh (4,2 km e-roller).</p>
         </div>
 
         <div class="p-4 rounded-2xl bg-paper-100 border border-paper-200">
@@ -945,10 +946,10 @@
         timecode: '0:00 – 0:08 · Fizikai infrastruktúra',
         title: 'A felhő acélból, vízből és áramból épül',
         subtitle: '„Amikor megnyomod az Entert, a kérdésed nem tűnik el a semmiben. Egyetlen üzenet a képernyődön hűtőventilátorokat és víztornyokat indít el fizikai adatközpontokban.”',
-        wh: '0.20 Wh',
+        wh: '0.33 Wh',
         whPct: 8,
-        water: '5 ml',
-        equiv: '1 LED-felvillanás',
+        water: '~1 ml',
+        equiv: '2 perc LED-fény',
         tone: 'sage'
       },
       {
@@ -959,9 +960,9 @@
         timecode: '0:08 – 0:22 · Megfelelő modellméret',
         title: 'Bányászkamion egy croissant-ért?',
         subtitle: '„Egy hatalmas, csúcskategóriás érvelő modellt használni egy háromsoros e-mail átírásához olyan, mint egy 40 tonnás bányászkamionnal menni a pékségbe egyetlen croissant-ért. Egy kompakt vagy helyi modell harmincszor kevesebb árammal végzi el ugyanazt.”',
-        wh: '0.15 vs 5.0 Wh',
+        wh: '0.1 vs 3.0 Wh',
         whPct: 22,
-        water: '0 vs 45 ml',
+        water: '0,3 vs 9 ml',
         equiv: '30-szoros energia-megtakarítás',
         tone: 'sage'
       },
@@ -972,10 +973,10 @@
         stepLabel: '03. JELENET / 05',
         timecode: '0:22 – 0:36 · Kimeneti formátum',
         title: 'A formátum-lépcső: szöveg vs. kép vs. videó',
-        subtitle: '„Egy rövid szöveges válasz alig több, mint néhány másodpercnyi LED-fény. Egy generált kép egy telefon negyedrésznyi töltését és egy pohár hűtővizet jelent. Egy ötmásodperces AI-videó egy e-rollerrel több mint négy kilométert hajthatna.”',
+        subtitle: '„Egy rövid szöveges válasz nagyjából két percnyi LED-fény. Egy generált kép egy telefon negyedrésznyi töltését és kb. két teáskanálnyi vizet jelent. Egy ötmásodperces AI-videó egy e-rollerrel több mint négy kilométert hajthatna.”',
         wh: '85.0 Wh',
         whPct: 95,
-        water: '300 ml',
+        water: '250 ml',
         equiv: '4,2 km e-rollerrel',
         tone: 'terracotta'
       },
@@ -989,7 +990,7 @@
         subtitle: '„Az AI-nak nincs memóriája – minden körben elölről újraolvassa a teljes beszélgetést. Egy külön „Köszönöm!” elküldése egy hosszú beszélgetés végén arra kényszeríti a szervert, hogy az egész szöveghegyet újraszámolja.”',
         wh: '1.1 → 4.8 Wh',
         whPct: 48,
-        water: '55 ml',
+        water: '14 ml',
         equiv: 'Teljes kontextus újraolvasva',
         tone: 'slate'
       },
@@ -1001,7 +1002,7 @@
         timecode: '0:48 – 1:00 · Kampány-felhívás',
         title: 'A napi hatásod szimulátora és a kampány-vállalás',
         subtitle: '„A tudatos AI-használat nem a technológia feladásáról szól, hanem az arányokról. Válassz megfelelő méretű modellt a rutinmunkához, írj kerek kérdéseket előre, és csak akkor generálj videót, amikor valóban számít.”',
-        wh: '0.12 Wh',
+        wh: '0.08 Wh',
         whPct: 6,
         water: '0 ml',
         equiv: 'Tudatos AI-szokás',
@@ -1147,9 +1148,9 @@
       fan2.classList.replace('fan-calm', 'fan-active');
       fiber.classList.replace('fiber-stream', 'fiber-stream-fast');
 
-      const wh = (scene1Count * 0.2).toFixed(2) + ' Wh';
-      const water = (scene1Count * 5) + ' ml';
-      updateTelemetry(wh, Math.min(45, scene1Count * 8), water, `${scene1Count} LED-felvillanás`, 'slate');
+      const wh = (scene1Count * 0.33).toFixed(2) + ' Wh';
+      const water = (scene1Count * 0.9).toFixed(1) + ' ml';
+      updateTelemetry(wh, Math.min(45, scene1Count * 8), water, `${scene1Count * 2} perc LED-fény`, 'slate');
 
       document.getElementById('scene1ClickStatus').textContent =
         `${scene1Count} kérdés elküldve · összesen: ${wh}, ${water} víz`;
@@ -1166,21 +1167,21 @@
       playGentleSound('low');
       document.getElementById('cardTruck').className = 'rounded-2xl bg-white border-2 border-terracotta-600 p-4 flex flex-col justify-between shadow-md smooth-ease';
       document.getElementById('cardBike').className = 'rounded-2xl bg-white border-2 border-paper-300 p-4 flex flex-col justify-between smooth-ease';
-      updateTelemetry('5,00 Wh', 55, '45 ml', '40 tonnás bányászkamion terhelése', 'terracotta');
+      updateTelemetry('3,00 Wh', 55, '9 ml', '40 tonnás bányászkamion terhelése', 'terracotta');
     });
 
     document.getElementById('btnSelectBike').addEventListener('click', () => {
       playGentleSound('chime');
       document.getElementById('cardBike').className = 'rounded-2xl bg-white border-2 border-sage-700 p-4 flex flex-col justify-between shadow-md smooth-ease';
       document.getElementById('cardTruck').className = 'rounded-2xl bg-white border-2 border-paper-300 p-4 flex flex-col justify-between smooth-ease';
-      updateTelemetry('0,15 Wh', 6, '0–2 ml', '30-szoros energia-megtakarítás', 'sage');
+      updateTelemetry('0,10 Wh', 6, '0,3 ml', '30-szoros energia-megtakarítás', 'sage');
     });
 
     // SCENE 3: Modality Podium Selector
     const MODALITY_STEPS = [
-      { wh: '0,20 Wh', pct: 8, water: '5 ml', equiv: '1 LED-felvillanás', tone: 'sage', border: 'border-sage-700' },
-      { wh: '3,00 Wh', pct: 38, water: '35 ml', equiv: '25% telefontöltés + 1 pohár víz', tone: 'slate', border: 'border-slateBlue-600' },
-      { wh: '85,0 Wh', pct: 96, water: '300 ml', equiv: '4,2 km egy e-rollerrel', tone: 'terracotta', border: 'border-terracotta-600' }
+      { wh: '0,33 Wh', pct: 8, water: '1 ml', equiv: '2 perc LED-fény', tone: 'sage', border: 'border-sage-700' },
+      { wh: '3,00 Wh', pct: 38, water: '9 ml', equiv: '25% telefontöltés + 2 teáskanál víz', tone: 'slate', border: 'border-slateBlue-600' },
+      { wh: '85,0 Wh', pct: 96, water: '250 ml', equiv: '4,2 km egy e-rollerrel', tone: 'terracotta', border: 'border-terracotta-600' }
     ];
 
     window.selectModalityStep = function(idx) {
@@ -1212,7 +1213,7 @@
       extraBlock.classList.add('block-drop');
 
       const wh = thanksAdded ? '5.60 Wh' : '2.10 Wh';
-      updateTelemetry(wh, thanksAdded ? 65 : 28, thanksAdded ? '65 ml' : '24 ml', `${contextTurns} kontextus-kör`, 'slate');
+      updateTelemetry(wh, thanksAdded ? 65 : 28, thanksAdded ? '17 ml' : '6 ml', `${contextTurns} kontextus-kör`, 'slate');
       document.getElementById('backpackStatusText').textContent =
         `Aktív kontextus: 4 kör (~3300 token) · terhelés: ${wh}`;
     });
@@ -1228,7 +1229,7 @@
       document.getElementById('robotEyeL').setAttribute('fill', '#FDF0EC');
       document.getElementById('robotEyeR').setAttribute('fill', '#FDF0EC');
 
-      updateTelemetry('4,80 Wh', 58, '55 ml', 'Újraolvasás: 4000 token!', 'terracotta');
+      updateTelemetry('4,80 Wh', 58, '14 ml', 'Újraolvasás: 4000 token!', 'terracotta');
       document.getElementById('backpackStatusText').textContent =
         'Külön „Köszönöm!” elküldve: a szerver újrafeldolgozta mind a 4000 korábbi tokent (4,80 Wh).';
     });
@@ -1242,7 +1243,7 @@
       document.getElementById('robotEyeL').setAttribute('fill', '#E8F3EE');
       document.getElementById('robotEyeR').setAttribute('fill', '#E8F3EE');
 
-      updateTelemetry('0,35 Wh', 10, '4 ml', 'Friss, tömör kontextus', 'sage');
+      updateTelemetry('0,35 Wh', 10, '1 ml', 'Friss, tömör kontextus', 'sage');
       document.getElementById('backpackStatusText').textContent =
         'Új beszélgetés indult · összevont kérés (~400 token) · terhelés: 0,35 Wh';
     });
@@ -1275,20 +1276,20 @@
       });
 
       // Compute single query cost
-      let baseWh = 0.15;
-      if (simState.task === 'text') baseWh = 0.15;
+      let baseWh = 0.1;
+      if (simState.task === 'text') baseWh = 0.1;
       if (simState.task === 'image') baseWh = 2.8;
       if (simState.task === 'video') baseWh = 55.0;
 
       let modelFactor = 1.0;
       if (simState.model === 'local') modelFactor = 0.8;
-      if (simState.model === 'compact') modelFactor = 1.4;
-      if (simState.model === 'giant') modelFactor = simState.task === 'video' ? 1.6 : 7.5;
+      if (simState.model === 'compact') modelFactor = 1.0;
+      if (simState.model === 'giant') modelFactor = simState.task === 'text' ? 30 : 1.6;
 
       const habitFactor = simState.habit === 'chatty' ? 2.6 : 1.0;
 
       const singleWh = baseWh * modelFactor * habitFactor;
-      const singleWater = simState.model === 'local' ? 0 : Math.round(singleWh * 11);
+      const singleWater = simState.model === 'local' ? 0 : +(singleWh * 3).toFixed(singleWh * 3 < 10 ? 1 : 0); // ≈ 3 ml/Wh (OpenAI 2026: on-site + power-plant water)
 
       // Annual (15 queries/day * 365 = 5,475 queries/year)
       const annualKwh = ((singleWh * 5475) / 1000).toFixed(1);
