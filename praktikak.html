@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Házi praktikák / Green home tips – EcoAI</title>
+<meta name="description" content="Böngészhető gyűjtemény környezetbarát otthoni tisztítási és javítási praktikákról: kereső, szűrők, „Mi van otthon?” – és amit soha ne keverj össze. / A browsable collection of eco-friendly home cleaning and repair tips.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EcoAI – Házi praktikák / Green home tips">
+<meta property="og:url" content="https://madcsaba.github.io/ai-awareness-wireframe/praktikak.html">
+<meta property="og:description" content="Tisztítás ecettel, szódabikarbónával, citromsavval – és egyszerű javítások. Kereshető, szűrhető. / Clean with vinegar, baking soda, citric acid – plus simple repairs. Searchable.">
+<meta property="og:image" content="https://madcsaba.github.io/ai-awareness-wireframe/og.png">
+<script src="nav.js" defer></script>
+<script>
+(function(){var l;try{l=localStorage.getItem("ecoai-lang")}catch(e){}
+if(l!=="hu"&&l!=="en")l=(navigator.language||"").toLowerCase().indexOf("hu")===0?"hu":"en";
+document.documentElement.setAttribute("data-lang",l);document.documentElement.lang=l;})();
+</script>
+<style>
+  :root{--bg:#f6f7f9;--panel:#fff;--line:#e3e6ea;--ink:#1a1d21;--dim:#6b7280;--acc:#2563eb;
+    --green:#16a34a;--green-d:#0f7a37;--soft:#f2fbf5;--amber:#b45309;--amber-soft:#fdf3e3;--red:#b91c1c;--red-soft:#fdeeee;
+    --display:ui-sans-serif,system-ui,"Segoe UI",Helvetica,Arial;--serif:Georgia,'Times New Roman',serif}
+  *{box-sizing:border-box}
+  html[data-lang="hu"] .en{display:none}
+  html[data-lang="en"] .hu{display:none}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--display);padding:34px 16px 80px}
+  .wrap{max-width:980px;margin:0 auto}
+  .head{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:34px 38px}
+  .kicker{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--green);font-weight:700}
+  h1{font:600 34px/1.2 var(--serif);margin:8px 0 8px;letter-spacing:-.01em}
+  .lead{font-size:17.5px;margin:0 0 18px;color:#333}
+  .warn{border:1.5px solid #f2c4c4;background:var(--red-soft);border-radius:14px;padding:14px 18px;font-size:14.5px}
+  .warn b{color:var(--red)}
+  .warn ul{margin:6px 0 0;padding-left:20px} .warn li{margin:0 0 3px}
+  .tools{z-index:5;background:rgba(246,247,249,.96);backdrop-filter:blur(6px);
+    padding:14px 0 10px;margin-top:18px}
+  .search{width:100%;font:inherit;font-size:16px;padding:12px 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff}
+  .search:focus{outline:none;border-color:var(--green)}
+  .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px;align-items:center}
+  .lbl{font-size:12px;font-weight:700;color:var(--dim);text-transform:uppercase;letter-spacing:.06em;margin-right:4px}
+  .chip{font:inherit;font-size:13.5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;cursor:pointer;color:var(--ink)}
+  .chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+  .chip.ing[aria-pressed="true"]{background:var(--amber);border-color:var(--amber)}
+  details.have{margin-top:9px;font-size:14px}
+  details.have summary{cursor:pointer;font-weight:700;color:var(--amber)}
+  details.have p{margin:6px 0;color:var(--dim);font-size:13.5px}
+  .count{font-size:13.5px;color:var(--dim);margin:6px 2px 0;display:flex;justify-content:space-between;gap:10px}
+  .reset{font:inherit;font-size:13.5px;background:none;border:0;color:var(--acc);cursor:pointer;padding:0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin-top:8px}
+  .tip{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0;overflow:hidden}
+  .tip summary{list-style:none;cursor:pointer;padding:16px 18px}
+  .tip summary::-webkit-details-marker{display:none}
+  .tip[open]{grid-column:1/-1}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--dim);margin-bottom:6px}
+  .tag{background:#eef1f4;border-radius:6px;padding:1px 8px}
+  .tag.cat{background:var(--soft);color:var(--green-d);font-weight:700}
+  .tip h3{font:600 18px/1.3 var(--serif);margin:0 0 4px}
+  .tip .sub{font-size:14px;color:var(--dim);margin:0}
+  .ings{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+  .ings span{font-size:12.5px;border:1px solid #f0d9b5;background:var(--amber-soft);color:#7a4510;border-radius:999px;padding:1px 9px}
+  .body{padding:0 18px 18px;border-top:1px solid var(--line)}
+  .body h4{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--dim);margin:16px 0 4px}
+  .body ol{margin:0;padding-left:22px} .body li{margin:0 0 5px}
+  .note{border-radius:10px;padding:9px 13px;font-size:14.5px;margin-top:10px}
+  .note.no{background:var(--amber-soft);border-left:3px solid var(--amber)}
+  .note.safe{background:var(--red-soft);border-left:3px solid var(--red)}
+  .note.eco{background:var(--soft);border-left:3px solid var(--green)}
+  .empty{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:26px;text-align:center;color:var(--dim)}
+  .foot{margin-top:28px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 24px;font-size:14px;color:var(--dim)}
+  .foot h2{font:600 19px/1.3 var(--serif);color:var(--ink);margin:0 0 8px}
+  .foot a{color:var(--acc)}
+  @media (min-width:761px){.tools{position:sticky;top:50px}}
+  @media (max-width:560px){
+    body{padding:22px 10px 60px}
+    .head{padding:24px 20px} h1{font-size:28px}
+    .grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <div class="kicker"><span class="hu">Házi praktikák</span><span class="en">Green home tips</span></div>
+    <h1><span class="hu">Tisztítás és javítás – kevesebb vegyszerrel</span><span class="en">Cleaning and repair – with fewer chemicals</span></h1>
+    <p class="lead"><span class="hu">Ecet, szódabikarbóna, citromsav, szappan és egy kis türelem. Keress rá a problémára, vagy jelöld be, mi van otthon. Minden praktikánál ott van, mire <b>ne</b> használd.</span>
+      <span class="en">Vinegar, baking soda, citric acid, soap and a little patience. Search for the problem, or tick what you have at home. Every tip says what <b>not</b> to use it on.</span></p>
+    <div class="warn">
+      <b><span class="hu">Soha ne keverd össze:</span><span class="en">Never mix:</span></b>
+      <ul>
+        <li><span class="hu"><b>Hipó</b> (klóros fehérítő) + ecet, citromsav vagy savas vízkőoldó → mérgező klórgáz.</span><span class="en"><b>Bleach</b> + vinegar, citric acid or acidic descaler → toxic chlorine gas.</span></li>
+        <li><span class="hu"><b>Hipó + ammónia</b> (pl. egyes ablaktisztítók) → mérgező gáz.</span><span class="en"><b>Bleach + ammonia</b> (e.g. some glass cleaners) → toxic gas.</span></li>
+        <li><span class="hu"><b>Ecet + hidrogén-peroxid</b> egy edényben → maró perecetsav. Egymás után, öblítéssel használhatók.</span><span class="en"><b>Vinegar + hydrogen peroxide</b> in one container → corrosive peracetic acid. Use one after the other, rinsing in between.</span></li>
+      </ul>
+      <span class="hu">Házi szert mindig címkézett flakonban tarts, gyerektől távol. Szellőztess.</span>
+      <span class="en">Keep home-made mixes in labelled bottles, away from children. Ventilate.</span>
+    </div>
+  </header>
+
+  <div class="tools">
+    <input id="q" class="search" type="search" autocomplete="off" aria-label="Keresés / Search">
+    <div class="row" id="cats"></div>
+    <div class="row" id="lvls"></div>
+    <details class="have" id="have">
+      <summary><span class="hu">Mi van otthon? – csak azt mutatom, amit meg tudsz csinálni</span><span class="en">What do you have? – show only what you can do now</span></summary>
+      <p><span class="hu">Jelöld be, ami megvan. A víz, a rongy és a kefe alapnak számít.</span><span class="en">Tick what you have. Water, cloths and brushes are assumed.</span></p>
+      <div class="row" id="ings"></div>
+    </details>
+    <div class="count"><span id="count"></span><button class="reset" id="reset" type="button"><span class="hu">Szűrők törlése</span><span class="en">Clear filters</span></button></div>
+  </div>
+
+  <div class="grid" id="list"></div>
+
+  <footer class="foot">
+    <h2><span class="hu">Honnan származnak a praktikák?</span><span class="en">Where do these tips come from?</span></h2>
+    <p><span class="hu">Közismert háztartási módszerek, saját szavainkkal leírva, egy könyvből sem másolva. A biztonsági figyelmeztetések a jól ismert vegyszer-összeférhetetlenségeken alapulnak. Ha egy gyártó mást ír (pl. a kávéfőző vagy a mosógép kézikönyve), az az irányadó. Javításhoz kérj segítséget a legközelebbi <a href="https://www.repaircafe.org/" rel="noopener">Repair Café</a>-ban.</span>
+      <span class="en">Well-known household methods, written in our own words, not copied from any book. Safety warnings follow well-established chemical incompatibilities. If a manufacturer says otherwise (e.g. your coffee machine or washing machine manual), follow the manual. For repairs, get help at your nearest <a href="https://www.repaircafe.org/" rel="noopener">Repair Café</a>.</span></p>
+    <p><span class="hu"><b>Szándékosan kihagytuk:</b> bórax (az EU-ban reprodukciót károsítónak minősül), illóolajok (bőrirritálók, macskára mérgezők lehetnek), só és ecet gyomirtásra (a talajt károsítja).</span>
+      <span class="en"><b>Deliberately left out:</b> borax (classed in the EU as toxic to reproduction), essential oils (skin irritants, can be toxic to cats), salt and vinegar as weed killer (harms the soil).</span></p>
+  </footer>
+</div>
+
+<script>
+/* ---------- alapanyagok / ingredients ---------- */
+var ING = {
+  ecet:["Ecet (10%)","Vinegar"], szoda:["Szódabikarbóna","Baking soda"], citromsav:["Citromsav","Citric acid"],
+  citrom:["Citrom","Lemon"], mososzoda:["Mosószóda","Washing soda"], perkarb:["Oxigénes fehérítő (perkarbonát)","Oxygen bleach (percarbonate)"],
+  peroxid:["Hidrogén-peroxid 3%","Hydrogen peroxide 3%"], szappan:["Mosogatószer / szappan","Dish soap / soap"],
+  kaliszappan:["Káliszappan","Potassium soft soap"], so:["Só","Salt"], olaj:["Étolaj / olaj","Cooking oil / oil"],
+  viasz:["Gyertya / viasz","Candle / wax"], alufolia:["Alufólia","Aluminium foil"], acelgyapot:["Acélgyapot","Steel wool"],
+  mikroszal:["Mikroszálas kendő","Microfibre cloth"], cerna:["Tű és cérna","Needle and thread"],
+  faragaszto:["Faragasztó + fogpiszkáló","Wood glue + toothpicks"], csavarhuzo:["Csavarhúzó","Screwdriver"],
+  glett:["Glett + csiszolópapír","Filler + sandpaper"], grafit:["Ceruza (grafit)","Pencil (graphite)"], pumpa:["Pumpa / dugulásoldó spirál","Plunger / drain snake"]
+};
+var CAT = {konyha:["Konyha","Kitchen"], furdo:["Fürdő","Bathroom"], mosas:["Mosás","Laundry"], lakas:["Lakás","Around the home"], javitas:["Javítás","Repair"], kert:["Kert, erkély","Garden, balcony"]};
+var LVL = {1:["Könnyű","Easy"],2:["Közepes","Medium"],3:["Haladó","Advanced"]};
+
+/* ---------- praktikák / tips ----------
+   c: kategória · l: nehézség · m: kb. perc · i: alapanyagok
+   t: cím · p: probléma · s: lépések · n: mire ne · b: biztonság · e: miért környezetbarát
+   minden szöveg: [HU, EN] */
+var TIPS = [
+{c:"konyha",l:1,m:30,i:["citromsav"],
+ t:["Vízkőtelenítés: vízforraló","Descaling a kettle"],p:["Fehér réteg a vízforraló alján","White scale in the kettle"],
+ s:[["Tölts bele vizet félig, tegyél bele 1–2 evőkanál citromsavat.","Forrald fel, és hagyd állni 20–30 percig.","Öntsd ki, öblítsd ki, majd egyszer forralj benne tiszta vizet, és azt is öntsd ki."],
+    ["Half-fill with water and add 1–2 tablespoons of citric acid.","Boil, then leave for 20–30 minutes.","Pour away, rinse, then boil clean water once and discard it."]],
+ n:["Zománcozatlan alumínium edényhez ne.","Not for bare aluminium vessels."],
+ e:["Rendszeres vízkőtelenítéssel kevesebb áram kell a forraláshoz.","Descaled kettles need less electricity to boil."]},
+{c:"konyha",l:1,m:15,i:["citrom"],
+ t:["Mikró tisztítása gőzzel","Steam-cleaning the microwave"],p:["Rászáradt fröccsenések a mikróban","Dried-on splatters in the microwave"],
+ s:[["Mikróálló tálba tegyél vizet és egy félbevágott citromot (vagy egy kanál ecetet).","Melegítsd 3–5 percig, amíg gőzölni kezd, majd hagyd csukva még 5 percig.","Töröld ki egy nedves ruhával – a lazult szennyeződés könnyen lejön."],
+    ["Put water and a halved lemon (or a spoonful of vinegar) in a microwave-safe bowl.","Heat for 3–5 minutes until steaming, then leave the door shut for 5 more minutes.","Wipe out with a damp cloth – the softened grime comes off easily."]],
+ b:["A tál és a gőz forró: óvatosan vedd ki.","The bowl and steam are hot: lift it out carefully."]},
+{c:"konyha",l:1,m:40,i:["szoda"],
+ t:["Odaégett lábas","Burnt-on pan"],p:["Leégett étel a lábas alján","Burnt food stuck to the bottom of a pan"],
+ s:[["Szórj az aljára 2–3 evőkanál szódabikarbónát, önts rá annyi vizet, hogy ellepje.","Forrald 10 percig, hagyd kihűlni.","Fakanállal vagy szivaccsal kapard le; makacs foltnál ismételd."],
+    ["Sprinkle 2–3 tablespoons of baking soda on the bottom and cover with water.","Simmer for 10 minutes, then let it cool.","Scrape with a wooden spoon or sponge; repeat for stubborn spots."]],
+ n:["Alumínium edényt sötétre színezhet; tapadásmentes bevonatot ne súrolj.","Can darken aluminium; don't scour non-stick coatings."],
+ e:["Nem kell erős sütőtisztító, és az edény is megmarad.","No harsh oven cleaner needed, and the pan lives on."]},
+{c:"konyha",l:2,m:30,i:["szoda","ecet"],
+ t:["Sütő tisztítása éjszakára","Overnight oven clean"],p:["Zsíros, odaégett sütőbelső","Greasy, baked-on oven interior"],
+ s:[["Keverj szódabikarbónát kevés vízzel kenhető pasztává.","Kend be a hideg sütő belsejét (a fűtőszálakat kerüld), hagyd rajta éjszakára.","Reggel nedves ruhával és műanyag kaparóval töröld ki.","A fehér maradékra permetezz hígított ecetet, és töröld át még egyszer."],
+    ["Mix baking soda with a little water into a spreadable paste.","Coat the inside of the cold oven (avoid heating elements) and leave overnight.","In the morning, wipe out with a damp cloth and a plastic scraper.","Spray diluted vinegar on the white residue and wipe once more."]],
+ n:["Öntisztító (pirolitikus) sütőbe ne – kövesd a kézikönyvet.","Not for self-cleaning (pyrolytic) ovens – follow the manual."],
+ e:["A legtöbb sütőtisztító spray erősen lúgos és maró.","Most oven sprays are strongly alkaline and corrosive."]},
+{c:"konyha",l:1,m:10,i:["so","citrom","olaj"],
+ t:["Fa vágódeszka felfrissítése","Refreshing a wooden chopping board"],p:["Szagos, foltos fadeszka","Smelly, stained wooden board"],
+ s:[["Szórj rá durva sót, és dörzsöld át egy fél citrommal.","Öblítsd le, és állítva, levegőn szárítsd.","Havonta egyszer kend át vékonyan étolajjal (pl. napraforgó)."],
+    ["Sprinkle coarse salt and scrub with half a lemon.","Rinse and dry standing upright in the air.","Once a month, rub in a thin coat of food-safe oil (e.g. sunflower)."]],
+ n:["Ne tedd mosogatógépbe, ne áztasd – megreped.","No dishwasher, no soaking – it will crack."]},
+{c:"konyha",l:1,m:2,i:["szoda"],
+ t:["Hűtőszag megkötése","Absorbing fridge odours"],p:["Kellemetlen szag a hűtőben","Unpleasant smell in the fridge"],
+ s:[["Tegyél be egy nyitott tálkában 2–3 evőkanál szódabikarbónát.","Havonta cseréld; a régit felhasználhatod a lefolyóhoz vagy súroláshoz."],
+    ["Put 2–3 tablespoons of baking soda in an open dish inside.","Replace monthly; reuse the old one for scrubbing or the drain."]],
+ e:["Illatosító helyett: nincs aeroszol, nincs műanyag patron.","Instead of air fresheners: no aerosol, no plastic cartridges."]},
+{c:"konyha",l:1,m:10,i:["szappan","szoda"],
+ t:["Zsíros konyhaszekrény","Greasy kitchen cupboards"],p:["Ragacsos zsírréteg a szekrényajtókon","Sticky grease film on cupboard doors"],
+ s:[["Langyos vízbe tegyél néhány csepp mosogatószert, és töröld át.","Makacs helyre kenj szódabikarbóna + pár csepp mosogatószer pasztát, és puha szivaccsal dörzsöld.","Töröld át tiszta vízzel, majd szárazra."],
+    ["Add a few drops of dish soap to warm water and wipe.","For stubborn spots, use a paste of baking soda and a few drops of soap with a soft sponge.","Wipe with clean water, then dry."]],
+ n:["Magasfényű, lakkozott felületet ne súrolj szódabikarbónával.","Don't scrub high-gloss or lacquered surfaces with baking soda."]},
+{c:"konyha",l:2,m:20,i:["pumpa"],
+ t:["Lassan folyó lefolyó","Slow kitchen drain"],p:["A mosogatóból lassan folyik le a víz","Water drains slowly from the sink"],
+ s:[["Először mechanikusan: pumpáld meg a lefolyót (a túlfolyót fogd be egy vizes ronggyal).","Ha nem segít, tegyél vödröt alá, csavard le a szifont, és tisztítsd ki.","Megelőzés: szűrőbetét a lefolyóba, zsírt ne önts bele – töröld ki az edényből papírral."],
+    ["Mechanical first: plunge the drain (cover the overflow with a wet cloth).","If that fails, put a bucket under the trap, unscrew it and clean it out.","Prevention: use a sink strainer and never pour fat down – wipe pans with paper first."]],
+ n:["A „szódabikarbóna + ecet vulkán” főleg látványos: a kettő közömbösíti egymást, igazi dugulásra kevés.","The 'baking soda + vinegar volcano' is mostly show: they neutralise each other and rarely clear a real clog."],
+ b:["Lúgos dugulásoldóval ne keverd; ha már öntöttél bele ilyet, ne pumpálj – kifröccsenhet.","Don't combine with chemical drain cleaner; if you've already used one, don't plunge – it can splash."],
+ e:["A vegyi dugulásoldó maró, és a szennyvízbe kerül.","Chemical drain cleaners are corrosive and end up in waste water."]},
+{c:"konyha",l:1,m:30,i:["citromsav"],
+ t:["Kávéfőző vízkőtelenítése","Descaling a coffee maker"],p:["Lassú, langyos kávé, vízköves gép","Slow, lukewarm coffee and a scaled-up machine"],
+ s:[["Nézd meg a kézikönyvet: sok gyártó megadja az arányt (jellemzően kb. 1 evőkanál citromsav fél liter vízhez).","Futtasd át a gépen kávé nélkül, majd 2–3 tartálynyi tiszta vízzel öblíts."],
+    ["Check the manual: many makers give a ratio (typically about 1 tablespoon of citric acid per half litre of water).","Run it through without coffee, then rinse with 2–3 tanks of clean water."]],
+ n:["Ha a gyártó kifejezetten tiltja a citromsavat (egyes gépeknél), használd az ajánlott szert.","If the manufacturer forbids citric acid (some machines do), use the recommended descaler."]},
+{c:"konyha",l:1,m:10,i:["szoda","mikroszal"],
+ t:["Fényes rozsdamentes mosogató","Shiny stainless steel sink"],p:["Foltos, vízköves mosogatótálca","Spotty, dull steel sink"],
+ s:[["Szórd meg szódabikarbónával, és nedves szivaccsal a szálirányban dörzsöld.","Öblítsd le, és mikroszálas kendővel töröld szárazra – ettől lesz fényes."],
+    ["Sprinkle with baking soda and scrub along the grain with a damp sponge.","Rinse and dry with a microfibre cloth – that's what makes it shine."]]},
+
+{c:"furdo",l:1,m:60,i:["ecet"],
+ t:["Vízköves csaptelep, zuhanyfej","Limescale on taps and showerheads"],p:["Fehér lerakódás, eltömődött zuhanyfej","White deposits, clogged showerhead"],
+ s:[["Áztass egy rongyot ecetbe, és tekerd a csapra; a zuhanyfejet ecetes zacskóba kösd.","Hagyd 30–60 percig.","Kefével dörzsöld át, öblítsd le bő vízzel, töröld szárazra."],
+    ["Soak a cloth in vinegar and wrap it around the tap; tie the showerhead into a bag of vinegar.","Leave for 30–60 minutes.","Brush, rinse well with water, and dry."]],
+ n:["Arany-, réz- vagy színes bevonatú csapra, márványra és mészkőre ne.","Not on gold, brass or coloured finishes, marble or limestone."],
+ e:["Megelőzés: zuhany után töröld szárazra a csapot – így vízkő sem lesz.","Prevention: wipe the tap dry after showering – no scale forms."]},
+{c:"furdo",l:1,m:2,i:["ecet"],
+ t:["Zuhanyfal: megelőzés lehúzóval","Shower glass: prevent with a squeegee"],p:["Vízkőfoltos zuhanyüveg","Water-spotted shower glass"],
+ s:[["Minden zuhanyzás után húzd le az üveget gumis lehúzóval – fél perc.","Ha már foltos: hígított ecettel (1:1) permetezd, 10 perc múlva töröld le."],
+    ["After every shower, squeegee the glass – thirty seconds.","If already spotted: spray with diluted vinegar (1:1), wipe off after 10 minutes."]],
+ n:["Természetes kő zuhanyfalra ne kerüljön ecet.","Keep vinegar off natural stone walls."],
+ e:["A legkörnyezetbarátabb tisztítás az, amire nincs szükség.","The greenest cleaning is the one you don't need."]},
+{c:"furdo",l:2,m:30,i:["szoda","peroxid"],
+ t:["Fekete fuga, penész","Black grout and mould"],p:["Sötét foltok a csempe fugáin","Dark stains in tile grout"],
+ s:[["Felületi szennyeződésre: szódabikarbóna-paszta és régi fogkefe.","Penészfoltra: permetezz rá 3%-os hidrogén-peroxidot, hagyd 10–15 percig, kefézd, öblítsd.","Utána szellőztess, és tartsd szárazon a helyiséget."],
+    ["For surface dirt: baking soda paste and an old toothbrush.","For mould: spray with 3% hydrogen peroxide, leave 10–15 minutes, brush and rinse.","Then ventilate and keep the room dry."]],
+ n:["Nagy, visszatérő penészfolt nedvességi hibát jelez – azt kell megoldani.","Large, recurring mould means a damp problem – fix the cause."],
+ b:["A peroxidot ne keverd ecettel egy flakonban. Kesztyű, szellőztetés.","Never mix peroxide with vinegar in one bottle. Gloves, ventilation."]},
+{c:"furdo",l:1,m:15,i:["citromsav"],
+ t:["Vízköves WC-csésze","Limescale in the toilet bowl"],p:["Sárgás-barna vízkőcsík a csészében","Yellow-brown scale ring in the bowl"],
+ s:[["Este szórj a csészébe 3–4 evőkanál citromsavat, ne öblíts le.","Reggel kefével dörzsöld át, és húzd le."],
+    ["In the evening, sprinkle 3–4 tablespoons of citric acid in the bowl; don't flush.","In the morning, brush and flush."]],
+ b:["Ha előtte klóros WC-tisztítót használtál, előbb öblíts le többször.","If you've used a bleach cleaner, flush several times first."]},
+{c:"furdo",l:1,m:5,i:["mikroszal"],
+ t:["Csíkmentes tükör és ablak","Streak-free mirrors and windows"],p:["Csíkos, foltos tükör","Streaky, smeared mirror"],
+ s:[["Nedvesíts be egy mikroszálas kendőt sima vízzel, csavard ki jól, és töröld át.","Egy száraz mikroszálas kendővel polírozd.","Nagyon zsíros üvegnél egy csepp mosogatószer a vízbe."],
+    ["Dampen a microfibre cloth with plain water, wring it out well and wipe.","Buff with a dry microfibre cloth.","For very greasy glass, add one drop of dish soap to the water."]],
+ e:["Nem kell ablaktisztító spray – sok közülük ammóniát tartalmaz.","No glass spray needed – many contain ammonia."]},
+
+{c:"mosas",l:1,m:2,i:["ecet"],
+ t:["Öblítő helyett","Instead of fabric softener"],p:["Merev törölköző, öblítő nélkül","Stiff towels without softener"],
+ s:[["Ne adagolj túl sok mosószert – a maradék teszi merevvé a textilt.","Ha kell, tegyél kb. 50 ml ecetet az öblítőrekeszbe.","Szárítás előtt rázd ki a törölközőket."],
+    ["Don't overdose detergent – residue is what makes fabric stiff.","If needed, put about 50 ml of vinegar in the softener compartment.","Shake towels out before drying."]],
+ n:["Ha a mosógép kézikönyve az ecetet tiltja (tömítések miatt), hagyd ki.","Skip it if your machine's manual advises against vinegar (seals)."],
+ e:["Az öblítők nehezen bomló anyagokat és illatanyagokat tartalmaznak.","Softeners contain slow-degrading compounds and fragrances."]},
+{c:"mosas",l:1,m:5,i:["szappan"],
+ t:["Zsírfolt a ruhán","Grease stain on clothes"],p:["Olaj- vagy zsírfolt","Oil or grease stain"],
+ s:[["Szárazon dörzsölj a foltba pár csepp mosogatószert.","Hagyd 10 percig, majd mosd ki a szokásos módon.","Szárítás előtt nézd meg: a hő beégeti a megmaradt foltot."],
+    ["Rub a few drops of dish soap into the dry stain.","Leave for 10 minutes, then wash as usual.","Check before drying: heat sets any remaining stain."]]},
+{c:"mosas",l:1,m:15,i:["so","peroxid"],
+ t:["Vérfolt","Blood stain"],p:["Friss vagy beszáradt vérfolt","Fresh or dried blood stain"],
+ s:[["Azonnal hideg vízzel öblítsd – soha ne meleggel, az kicsapja a fehérjét.","Beszáradt foltra: hideg sós vízben áztasd 30 percig.","Fehér pamuton csepegtess rá 3%-os hidrogén-peroxidot, majd öblítsd."],
+    ["Rinse immediately in cold water – never hot, which sets the protein.","For dried stains: soak in cold salt water for 30 minutes.","On white cotton, dab with 3% hydrogen peroxide, then rinse."]],
+ n:["Peroxidot színes, selyem- vagy gyapjúanyagra ne.","No peroxide on coloured fabrics, silk or wool."]},
+{c:"mosas",l:1,m:240,i:["perkarb"],
+ t:["Megsárgult fehér ruha","Yellowed whites"],p:["Szürkés, sárgás fehérnemű, ing","Greyish, yellowed whites"],
+ s:[["Oldj fel meleg (40–60 °C) vízben 1–2 evőkanál oxigénes fehérítőt (nátrium-perkarbonát).","Áztasd 2–4 órát vagy éjszakára, majd mosd ki."],
+    ["Dissolve 1–2 tablespoons of oxygen bleach (sodium percarbonate) in warm water (40–60 °C).","Soak 2–4 hours or overnight, then wash."]],
+ n:["Gyapjúra, selyemre, fémgombos ruhára ne.","Not for wool, silk or garments with metal buttons."],
+ b:["Kesztyűt használj, ne keverd hipóval.","Wear gloves; never mix with bleach."],
+ e:["Vízre, szódára és oxigénre bomlik – klóros fehérítő nélkül.","Breaks down into water, soda and oxygen – no chlorine bleach."]},
+{c:"mosas",l:2,m:90,i:["citromsav"],
+ t:["Mosógép karbantartása","Washing machine care"],p:["Dohos szag, szürke lerakódás","Musty smell, grey residue"],
+ s:[["Havonta futtass egy üres, 60 °C-os programot 2–3 evőkanál citromsavval a dobban.","Tisztítsd ki a szivattyúszűrőt (vödör, törölköző alá) és az ajtótömítés redőit.","Mosás után hagyd nyitva az ajtót és a mosószertartót, hogy kiszellőzzön."],
+    ["Monthly, run an empty 60 °C cycle with 2–3 tablespoons of citric acid in the drum.","Clean the pump filter (bucket and towel underneath) and the folds of the door seal.","Leave the door and detergent drawer open after washing to air out."]],
+ n:["Ha a kézikönyv saját szert ír elő, azt kövesd.","If the manual prescribes its own cleaner, follow it."],
+ e:["A tiszta gép tovább bírja, és alacsonyabb hőfokon is jól mos.","A clean machine lasts longer and washes well at lower temperatures."]},
+{c:"mosas",l:1,m:0,i:[],
+ t:["Alacsony hőfok, teli dob","Lower temperature, full drum"],p:["Magas áramszámla a mosástól","High electricity use from laundry"],
+ s:[["Normál szennyezettségű ruhát 30–40 °C-on moss – a mai mosószerek erre készülnek.","Töltsd meg a dobot (de ne tömd tele), és használd az eco programot.","Ha teheted, szárítókötélen szárítsd."],
+    ["Wash normally soiled laundry at 30–40 °C – modern detergents are made for it.","Fill the drum (without cramming) and use the eco programme.","Line-dry when you can."]],
+ e:["A mosás energiájának nagy része a víz felmelegítésére megy.","Most of a wash's energy goes into heating water."]},
+{c:"mosas",l:1,m:40,i:["szoda"],
+ t:["Izzadságszagú sportruha","Sweaty sportswear smell"],p:["Mosás után is szagos edzőruha","Gym clothes still smell after washing"],
+ s:[["Mosás előtt áztasd 30 percig langyos vízben, amibe 2 evőkanál szódabikarbónát tettél.","Fordítsd ki, és mosd a szokásos módon; azonnal teregesd ki."],
+    ["Before washing, soak for 30 minutes in lukewarm water with 2 tablespoons of baking soda.","Turn inside out and wash as usual; hang up straight away."]],
+ n:["Technikai anyagot ne moss forrón, és ne használj hozzá öblítőt.","Don't wash technical fabrics hot, and skip softener."]},
+
+{c:"lakas",l:1,m:5,i:["szappan"],
+ t:["Univerzális tisztító","All-purpose cleaner"],p:["Mindennapi törlés asztalon, pulton","Everyday wiping of tables and counters"],
+ s:[["Egy spriccflakon langyos vízbe tegyél fél teáskanál mosogatószert vagy folyékony szappant.","Rázd össze, permetezd, töröld át mikroszálas kendővel."],
+    ["Add half a teaspoon of dish soap or liquid soap to a spray bottle of warm water.","Shake, spray, and wipe with a microfibre cloth."]],
+ n:["Ne keverj bele ecetet – a szappannal kicsapódik, és ragad.","Don't add vinegar – it curdles the soap and leaves a sticky film."],
+ e:["Egy újratöltött flakon kiváltja a fél polcnyi speciális spray-t.","One refilled bottle replaces half a shelf of special sprays."]},
+{c:"lakas",l:1,m:30,i:["szoda"],
+ t:["Szagos szőnyeg, kárpit","Smelly carpet or upholstery"],p:["Állott szag, háziállatszag","Stale or pet smell"],
+ s:[["Szórj rá vékonyan szódabikarbónát.","Hagyd rajta 30 percig (vagy éjszakára).","Porszívózd fel alaposan."],
+    ["Sprinkle a thin layer of baking soda.","Leave for 30 minutes (or overnight).","Vacuum thoroughly."]],
+ n:["Gyapjú- és selyemszőnyegen előbb egy rejtett helyen próbáld ki.","On wool or silk rugs, test in a hidden spot first."]},
+{c:"lakas",l:2,m:15,i:["alufolia","szoda"],
+ t:["Megfeketedett ezüst","Tarnished silver"],p:["Fekete réteg az ezüst evőeszközön","Black tarnish on silver cutlery"],
+ s:[["Bélelj ki egy tálat alufóliával, fényes oldalával felfelé.","Tedd bele az ezüstöt úgy, hogy érintse a fóliát; szórj rá 2 evőkanál szódabikarbónát.","Önts rá forró vizet, hagyd 5–10 percig, majd öblítsd és töröld szárazra."],
+    ["Line a bowl with aluminium foil, shiny side up.","Lay the silver on it, touching the foil; sprinkle with 2 tablespoons of baking soda.","Pour over hot water, leave 5–10 minutes, then rinse and dry."]],
+ n:["Ragasztott nyelű, szándékosan patinázott vagy vékonyan ezüstözött darabra ne.","Not for glued handles, deliberately patinated or thinly plated pieces."],
+ e:["Fémpolírozó és dörzsölés nélkül: a folyamat elektrokémiai.","No metal polish or scrubbing: the process is electrochemical."]},
+{c:"lakas",l:1,m:10,i:["olaj","szappan"],
+ t:["Matricaragasztó-maradék","Sticker residue"],p:["Ragacsos címke-maradék üvegen, dobozon","Sticky label residue on glass or jars"],
+ s:[["Kend be étolajjal, hagyd 5 percig.","Kaparj le, amennyit lehet, majd mosogatószeres vízzel mosd le."],
+    ["Coat with cooking oil and leave for 5 minutes.","Scrape off what you can, then wash with soapy water."]],
+ n:["Papírra, festetlen fára ne – beissza az olajat.","Not on paper or unfinished wood – it soaks up the oil."]},
+{c:"lakas",l:1,m:15,i:["viasz"],
+ t:["Gyertyaviasz a terítőn","Candle wax on a tablecloth"],p:["Rászáradt viasz textílián","Dried wax on fabric"],
+ s:[["Tedd a fagyasztóba fél órára, majd törd le a viaszt.","A maradékra tegyél papírtörlőt, és langyos vasalóval vasald át – a papír felissza.","Mosd ki a szokásos módon."],
+    ["Put it in the freezer for half an hour, then crack the wax off.","Lay paper towel over the rest and press with a warm iron – the paper absorbs it.","Wash as usual."]],
+ n:["Szintetikus anyagnál alacsony hőfokon vasalj.","Use a low iron setting on synthetics."]},
+{c:"lakas",l:2,m:60,i:["acelgyapot","olaj"],
+ t:["Rozsdás öntöttvas serpenyő","Rusty cast iron pan"],p:["Rozsdafoltok az öntöttvason","Rust spots on cast iron"],
+ s:[["Acélgyapottal dörzsöld le a rozsdát, mosd el, és azonnal szárítsd meg a tűzhelyen.","Kend át nagyon vékonyan olajjal, töröld le a fölösleget.","Tedd a 220 °C-os sütőbe fejjel lefelé egy órára, és hagyd benne kihűlni."],
+    ["Scrub off the rust with steel wool, wash, and dry immediately on the hob.","Rub in a very thin coat of oil and wipe off the excess.","Bake upside down at 220 °C for an hour and let it cool in the oven."]],
+ b:["Szellőztess: a beégetés füstölhet.","Ventilate: seasoning can smoke."],
+ e:["Egy jól karbantartott öntöttvas serpenyő évtizedekig kitart.","A well-kept cast iron pan lasts for decades."]},
+
+{c:"javitas",l:2,m:30,i:["faragaszto","csavarhuzo"],
+ t:["Kilazult csavar, kitágult furat","Loose screw in a stripped hole"],p:["A csavar körbeforog a fában (szekrényajtó, szék)","Screw just spins in the wood (cabinet door, chair)"],
+ s:[["Csavard ki a csavart.","Tölts a furatba faragasztót, és tömd ki fogpiszkálókkal; a kilógó végeket vágd le.","Száradás után (kb. 1 óra) csavard vissza a csavart."],
+    ["Remove the screw.","Put wood glue in the hole and pack it with toothpicks; trim the ends flush.","Once dry (about 1 hour), drive the screw back in."]],
+ e:["Egy fillérekbe kerülő javítás – nem kell új bútor.","A penny repair – no new furniture needed."]},
+{c:"javitas",l:1,m:5,i:["viasz"],
+ t:["Akadó fiók","Sticking drawer"],p:["Nehezen nyíló, nyikorgó fafiók","Drawer that sticks or squeaks"],
+ s:[["Húzd ki a fiókot.","Dörzsöld át a sínt és a fiók alsó éleit gyertyával vagy száraz szappannal.","Tedd vissza, és húzd ki-be néhányszor."],
+    ["Take the drawer out.","Rub the runners and bottom edges with a candle or dry bar of soap.","Put it back and slide it in and out a few times."]]},
+{c:"javitas",l:1,m:5,i:["olaj"],
+ t:["Nyikorgó ajtópánt","Squeaky door hinge"],p:["Nyikorog az ajtó","The door squeaks"],
+ s:[["Emeld meg az ajtót, vagy üsd ki a pántcsapot alulról.","Cseppents a csapra 1–2 csepp varrógép- vagy háztartási olajat.","Tedd vissza, mozgasd meg az ajtót, és töröld le a fölösleget."],
+    ["Lift the door or tap the hinge pin out from below.","Put 1–2 drops of sewing-machine or household oil on the pin.","Refit, swing the door a few times and wipe off the excess."]],
+ n:["Étolaj ide nem jó: idővel gyantásodik, és porral ragad.","Not cooking oil: it turns gummy and collects dust."]},
+{c:"javitas",l:3,m:45,i:["csavarhuzo"],
+ t:["Csöpögő csap","Dripping tap"],p:["Elzárva is csöpög a csap","The tap drips even when closed"],
+ s:[["Zárd el a csap alatti sarokszelepet (vagy a főcsapot), nyisd ki a csapot.","Szereld szét a fogantyút, vedd ki a kerámiabetétet vagy a tömítést.","Vidd el a boltba mintának, cseréld ugyanolyanra, és szereld vissza."],
+    ["Shut off the isolation valve under the tap (or the mains) and open the tap.","Take off the handle and remove the cartridge or washer.","Take it to the shop as a sample, swap for an identical one and reassemble."]],
+ b:["Ha bizonytalan vagy, hívj szakembert vagy menj Repair Café-ba.","If unsure, call a plumber or visit a Repair Café."],
+ e:["Egy másodpercenként csöpögő csap évente több ezer liter vizet pazarol.","A tap dripping once a second wastes thousands of litres a year."]},
+{c:"javitas",l:2,m:60,i:["glett"],
+ t:["Kis lyuk a falban","Small hole in the wall"],p:["Szög- vagy tipli-lyuk a festett falon","Nail or plug hole in a painted wall"],
+ s:[["Távolítsd el a laza darabokat, és portalanítsd a lyukat.","Spaklival töltsd ki gletteléssel, kicsit túltöltve.","Száradás után csiszold simára, és fesd át."],
+    ["Remove loose bits and dust out the hole.","Fill with filler using a putty knife, slightly overfilled.","Once dry, sand smooth and paint over."]],
+ b:["Fúrás előtt ellenőrizd, nem fut-e ott vezeték vagy cső.","Before drilling, check for cables or pipes."]},
+{c:"javitas",l:1,m:10,i:["cerna"],
+ t:["Leesett gomb felvarrása","Sewing a button back on"],p:["Leesett vagy lötyögő gomb","Missing or loose button"],
+ s:[["Fűzz be dupla cérnát, kösd csomóra.","Varrd fel 5–6 öltéssel, de hagyj egy kis lazaságot a gomb alatt.","A gomb alatt tekerd körbe a szálat néhányszor (ez a „nyak”), és a fonákon csomózd el."],
+    ["Thread a needle with doubled thread and knot it.","Sew 5–6 stitches, leaving a little slack under the button.","Wind the thread around under the button a few times (the 'shank') and knot it on the back."]],
+ e:["A textilipar az egyik legnagyobb kibocsátó – minden megjavított ruha számít.","Textiles are a major emitter – every mended garment counts."]},
+{c:"javitas",l:2,m:30,i:["cerna"],
+ t:["Kis lyuk a zoknin, pulóveren","Small hole in a sock or jumper"],p:["Kopott, kilyukadt kötött darab","Worn-through knitwear"],
+ s:[["Húzd a lyukas részt egy domború tárgyra (pl. kanál, mandarin).","Hasonló színű fonallal öltögess sűrű sorokat a lyuk egyik szélétől a másikig.","Fordítsd 90°-kal, és szőj át a sorokon felváltva fölé-alá – kész a stoppolás."],
+    ["Stretch the hole over something rounded (a spoon, a tangerine).","With matching yarn, stitch close parallel rows across the hole.","Turn 90° and weave over and under those rows – that's darning."]]},
+{c:"javitas",l:1,m:5,i:["grafit"],
+ t:["Akadó cipzár","Stuck zip"],p:["Nehezen húzható, beakadó cipzár","Zip that sticks or jams"],
+ s:[["Dörzsöld át a fogakat puha grafitceruzával (vagy száraz szappannal, gyertyával).","Húzd fel-le néhányszor."],
+    ["Rub the teeth with a soft pencil (or dry soap, or a candle).","Run the slider up and down a few times."]],
+ n:["Világos anyagon a grafit fog – ott szappant használj.","Graphite can mark light fabric – use soap there."]},
+
+{c:"kert",l:1,m:10,i:[],
+ t:["Gyom a térkő fugáiban","Weeds between paving stones"],p:["Kinő a gaz a járólapok között","Weeds growing between pavers"],
+ s:[["Kézzel vagy fugakaparóval húzd ki, lehetőleg eső után.","A főzésből megmaradt forró (tészta-, krumplifőző) vizet öntsd rá óvatosan."],
+    ["Pull by hand or with a joint scraper, ideally after rain.","Carefully pour leftover hot cooking water (pasta, potato) over them."]],
+ n:["Növényágyás mellett ne használd a forró vizet. Sót és ecetet ne – a talajt károsítják.","No hot water near beds. No salt or vinegar – they harm the soil."],
+ b:["Forró víz: zárt cipő, óvatosan.","Hot water: closed shoes, take care."],
+ e:["Gyomirtó nélkül: nem kerül vegyszer a talajvízbe.","No herbicide: nothing in the groundwater."]},
+{c:"kert",l:1,m:10,i:["kaliszappan"],
+ t:["Levéltetű a növényen","Aphids on plants"],p:["Apró tetvek a hajtásvégeken","Tiny aphids on shoot tips"],
+ s:[["Először erős vízsugárral mosd le őket.","Ha visszatérnek: 1 liter vízben oldj fel 1–2 evőkanál káliszappant.","Este permetezd a fertőzött részekre; pár nap múlva ismételd."],
+    ["First, blast them off with a strong jet of water.","If they return: dissolve 1–2 tablespoons of potassium soft soap in 1 litre of water.","Spray the affected parts in the evening; repeat after a few days."]],
+ n:["Előbb néhány levélen próbáld ki; napsütésben és virágzáskor ne permetezz.","Test on a few leaves first; don't spray in sun or on open flowers."],
+ e:["Kíméli a katicákat és a beporzókat, amelyek a tetveket is eszik.","Spares ladybirds and pollinators, which also eat aphids."]}
+];
+
+/* ---------- állapot és kirajzolás ---------- */
+var st={q:"",cat:"",lvl:0,have:{}};
+function L(){return document.documentElement.getAttribute("data-lang")==="en"?1:0}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function norm(s){return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
+function hay(t){var a=[t.t,t.p,t.n||["",""],t.b||["",""],t.e||["",""]];var out="";
+  a.forEach(function(x){out+=" "+x[0]+" "+x[1]});
+  t.s[0].concat(t.s[1]).forEach(function(x){out+=" "+x});
+  t.i.forEach(function(k){out+=" "+ING[k][0]+" "+ING[k][1]});
+  out+=" "+CAT[t.c][0]+" "+CAT[t.c][1];return norm(out)}
+TIPS.forEach(function(t){t.h=hay(t)});
+var haveAny=function(){for(var k in st.have)if(st.have[k])return true;return false};
+
+function chips(el,arr,key,cls){var l=L();
+  el.innerHTML='<span class="lbl">'+arr.label[l]+'</span>'+arr.items.map(function(it){
+    var on=key==="have"?!!st.have[it[0]]:String(st[key])===String(it[0]);
+    return '<button type="button" class="chip'+(cls?" "+cls:"")+'" data-k="'+key+'" data-v="'+it[0]+'" aria-pressed="'+on+'">'+esc(it[1][l])+'</button>'}).join("")}
+
+function renderTools(){var l=L();
+  document.getElementById("q").placeholder=l?"Search: limescale, stain, drawer…":"Keresés: vízkő, folt, fiók…";
+  chips(document.getElementById("cats"),{label:["Téma","Topic"],items:[["",["Mind","All"]]].concat(Object.keys(CAT).map(function(k){return[k,CAT[k]]}))},"cat");
+  chips(document.getElementById("lvls"),{label:["Nehézség","Difficulty"],items:[[0,["Mind","All"]]].concat(Object.keys(LVL).map(function(k){return[k,LVL[k]]}))},"lvl");
+  var used={};TIPS.forEach(function(t){t.i.forEach(function(k){used[k]=1})});
+  chips(document.getElementById("ings"),{label:["Megvan","I have"],items:Object.keys(ING).filter(function(k){return used[k]}).map(function(k){return[k,ING[k]]})},"have","ing");
+}
+
+function card(t){var l=L(),n=t.n?'<div class="note no"><b>'+(l?"Not for: ":"Mire ne: ")+'</b>'+esc(t.n[l])+'</div>':"",
+  b=t.b?'<div class="note safe"><b>'+(l?"Safety: ":"Biztonság: ")+'</b>'+esc(t.b[l])+'</div>':"",
+  e=t.e?'<div class="note eco"><b>'+(l?"Why it's greener: ":"Miért zöldebb: ")+'</b>'+esc(t.e[l])+'</div>':"";
+  var time=t.m?(t.m>=60?Math.round(t.m/60*10)/10+(l?" h":" óra"):t.m+(l?" min":" perc")):(l?"habit":"szokás");
+  return '<details class="tip"><summary><div class="meta"><span class="tag cat">'+esc(CAT[t.c][l])+'</span><span class="tag">'+esc(LVL[t.l][l])+'</span><span class="tag">~'+time+'</span></div>'+
+    '<h3>'+esc(t.t[l])+'</h3><p class="sub">'+esc(t.p[l])+'</p>'+
+    (t.i.length?'<div class="ings">'+t.i.map(function(k){return'<span>'+esc(ING[k][l])+'</span>'}).join("")+'</div>':"")+
+    '</summary><div class="body"><h4>'+(l?"Steps":"Lépések")+'</h4><ol>'+t.s[l].map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+'</ol>'+n+b+e+'</div></details>'}
+
+function renderList(){var l=L(),q=norm(st.q.trim()),words=q?q.split(/\s+/):[],ha=haveAny();
+  var res=TIPS.filter(function(t){
+    if(st.cat&&t.c!==st.cat)return false;
+    if(+st.lvl&&t.l!==+st.lvl)return false;
+    if(ha&&!t.i.every(function(k){return st.have[k]}))return false;
+    return words.every(function(w){return t.h.indexOf(w)>=0})});
+  var list=document.getElementById("list");
+  list.innerHTML=res.length?res.map(card).join(""):'<div class="empty">'+(l?"No tips match. Try fewer filters or another word.":"Nincs találat. Próbálj kevesebb szűrőt vagy másik szót.")+'</div>';
+  document.getElementById("count").textContent=(l?res.length+" of "+TIPS.length+" tips":res.length+" / "+TIPS.length+" praktika");
+}
+function render(){renderTools();renderList()}
+
+document.addEventListener("click",function(ev){var b=ev.target.closest(".chip");if(!b)return;
+  var k=b.dataset.k,v=b.dataset.v;
+  if(k==="have")st.have[v]=!st.have[v];else st[k]=(String(st[k])===v&&v!==""&&v!=="0")?(k==="lvl"?0:""):v;
+  render()});
+document.getElementById("q").addEventListener("input",function(e){st.q=e.target.value;renderList()});
+document.getElementById("reset").addEventListener("click",function(){st={q:"",cat:"",lvl:0,have:{}};document.getElementById("q").value="";render()});
+window.addEventListener("ecoai:lang",render);
+render();
+</script>
+</body>
+</html>
