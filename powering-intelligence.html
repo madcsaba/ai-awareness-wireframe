@@ -3816,6 +3816,7 @@ main{color-scheme:light}
   var key = "index.html";
   if (/\/social-graphic\//.test(path)) key = "social-graphic";
   else if (/\/one-pager\//.test(path)) key = "one-pager";
+  else if (/\/szervora\//.test(path)) key = "szervora";
   else if (seg.length && !/\/$/.test(path)) key = seg[seg.length - 1];
 
   /* [EN változat, HU változat] — null = nincs fordítás (még) */
@@ -3830,6 +3831,7 @@ main{color-scheme:light}
     "media.html": ["media.html", "media.html"],
     "beyond-the-chatbox.html": ["beyond-the-chatbox.html", "beyond-the-chatbox.html"],
     "start.html": ["start.html", "start.html"],
+    "szervora": ["szervora", "szervora"],
     "eco-feedback.html": ["eco-feedback.html", "eco-feedback-hu.html"],
     "eco-feedback-hu.html": ["eco-feedback.html", "eco-feedback-hu.html"],
     "petition.html": ["petition.html", "petition-hu.html"],
@@ -3882,6 +3884,7 @@ main{color-scheme:light}
          ["", "Túl a chatablakon", "Beyond the chatbox", "beyond-the-chatbox.html", "beyond-the-chatbox.html", "HU/EN"],
          ["", "Melyik modellt használd?", "Which model to use?", "models.html", "models.html", "HU/EN"],
          ["", "Hogyan kezdj bele", "How to get started", "start.html", "start.html", "HU/EN"],
+         ["", "Házi praktikák", "Green home tips", "szervora/", "szervora/", "HU/EN"],
          ["", "A projekt története", "The story", "story.html", "story.html", "HU/EN"]]],
       [hu ? "Vegyél részt" : "Take part", [
          ["", "Petíció", "Petition", "petition.html", "petition-hu.html", "HU/EN"],
@@ -3893,7 +3896,7 @@ main{color-scheme:light}
          ["", "One-pager", "One-pager", "one-pager/Main.dc.html", "one-pager/Main.dc.html", "EN"]]]
     ];
     var cur = M[hu ? 1 : 0] || key;
-    function isCur(f) { return f === cur || f.split("/").pop() === key || (f === "app/" && key === "app"); }
+    function isCur(f) { return f === cur || f.split("/").pop() === key || (f === "app/" && key === "app") || f === key + "/"; }
     var inBar = items.some(function (it) { return it[0] !== "home" && isCur(it[2]); }) || key === "index.html";
 
     var html =
