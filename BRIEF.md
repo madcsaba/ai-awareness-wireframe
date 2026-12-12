@@ -5,7 +5,7 @@
 Laikus háztartások, gyors „mivel tisztítsam / hogyan javítsam ezt?” kérdésekre; a házi praktikák könyvek böngészhető, ellenőrzött változata.
 
 ## Kimenet
-`praktikak.html` – egyfájlos HU/EN oldal ezen a repón (GitHub Pages), mobilra optimalizálva.
+`szervora/index.html` (URL: `…/szervora/`) – egyfájlos HU/EN oldal ezen a repón (GitHub Pages), mobilra optimalizálva.
 
 ## Ami megvan (hivatkozások, nem másolat)
 Nincs saját anyag; az első tételeket Claude írja meg saját szavaival (könyvből nem másol).
@@ -40,4 +40,4 @@ Magyarul, röviden.
 
 ## Nyitott kérdések / feltételezések
 - Bórax és illóolajok szándékosan kimaradnak (egészségügyi okból).
-- Tételek bővítése: a `praktikak.html` `TIPS` tömbjébe.
+- Tételek bővítése: a `szervora/index.html` `TIPS` tömbjébe.
