@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="hu" data-lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>photofridge – analog workhouse</title>
+<meta name="description" content="photofridge – kézzel nagyított analóg fotó hűtőmágnesek és printek, 2016 óta. Hand-enlarged analog photo fridge magnets and prints since 2016.">
+<meta property="og:title" content="photofridge – analog workhouse">
+<meta property="og:description" content="Kézzel nagyított analóg fotó hűtőmágnesek, 2016 óta. Hand-enlarged analog photo magnets since 2016.">
+<meta property="og:url" content="https://madcsaba.github.io/ai-awareness-wireframe/photofridge/">
+<meta property="og:image" content="https://madcsaba.github.io/ai-awareness-wireframe/photofridge/img/cover-1.jpg">
+<link rel="icon" href="img/logo.png">
+<script>
+  (function(){var l=localStorage.getItem("photofridge-lang")||((navigator.language||"").slice(0,2)==="hu"?"hu":"en");
+  document.documentElement.dataset.lang=l;document.documentElement.lang=l;})();
+</script>
+<style>
+  :root{--ink:#222;--soft:#555;--mute:#9a9a9a;--line:#e6e6e6}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html[data-lang="hu"] .en,html[data-lang="en"] .hu{display:none}
+  body{background:#fff;color:var(--ink);font:300 15px/1.65 "Helvetica Neue",ui-sans-serif,system-ui,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%;height:auto}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+
+  #lang{position:fixed;top:16px;right:18px;z-index:50;font:400 12px/1 inherit;letter-spacing:.08em;color:var(--mute);background:#fff;border:1px solid var(--line);border-radius:20px;padding:7px 11px;cursor:pointer}
+  #lang:hover{color:var(--ink);border-color:var(--ink)}
+
+  header{text-align:center}
+  header.wrap{padding-top:72px;padding-bottom:8px}
+  header .logo{display:inline-block;width:min(600px,82vw)}
+  .since{color:var(--mute);font-size:19px;margin-top:44px}
+  nav{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 22px;margin-top:22px;font-size:14px;color:var(--mute)}
+  nav a:hover,nav a.on{color:var(--ink)}
+  body.home nav{display:none}
+
+  h1.title{text-align:center;font-weight:300;font-size:32px;color:#444;margin:44px 0 40px}
+  h2{font-size:14px;font-weight:600;color:#444;margin:0 0 14px}
+  h3.city{font-size:12px;font-weight:400;letter-spacing:.08em;color:var(--mute);text-transform:uppercase;margin:44px 0 14px}
+  .center{text-align:center}
+  .lead{max-width:440px;margin:0 auto 44px;text-align:center;color:#777;font-size:14px}
+  .lead p+p{margin-top:16px}
+  section[data-page]{padding-bottom:40px}
+
+  /* home cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+  .card img{aspect-ratio:756/591;object-fit:cover;width:100%;transition:opacity .25s}
+  .card:hover img{opacity:.85}
+  .card span.l{display:block;text-align:center;margin-top:12px;font-size:15px;color:#444}
+  .card.call span.l b{font-weight:600}
+
+  /* galleries */
+  .masonry{columns:3 240px;column-gap:10px}
+  .masonry.two{columns:2 300px}
+  .masonry figure{break-inside:avoid;margin-bottom:10px;cursor:zoom-in;background:#f3f3f3}
+  .masonry img{width:100%;transition:opacity .25s}
+  .masonry figure:hover img{opacity:.88}
+  .hero-img{max-width:720px;margin:44px auto}
+
+  .specs{text-align:center;color:#777;font-size:14px;margin:44px 0}
+  .specs dt{margin-top:18px;color:#999}
+  .specs dd{margin:0}
+
+  .shops{display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:14px;color:#555;margin-bottom:56px}
+  .shops h2{margin-top:22px}
+  .shops ul{list-style:none}
+
+  .contact{text-align:center;color:#444;font-size:16px;margin:64px 0 36px;line-height:2.2}
+  .contact a{border-bottom:1px solid var(--line)}
+  .contact a:hover{border-color:var(--ink)}
+  form{max-width:520px;margin:0 auto}
+  label{display:block;font-size:13px;color:#888;margin:16px 0 6px}
+  input,textarea{width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid #ddd;border-radius:3px;color:var(--ink)}
+  input:focus,textarea:focus{outline:none;border-color:#999}
+  textarea{min-height:140px;resize:vertical}
+  button.send{margin-top:18px;font:inherit;font-size:15px;background:#333;color:#fff;border:0;border-radius:3px;padding:11px 30px;cursor:pointer}
+  button.send:hover{background:#000}
+  .note{font-size:12px;color:var(--mute);margin-top:10px}
+
+  .call{max-width:620px;margin:0 auto;color:#444}
+  .call p{margin-bottom:16px}
+  .call ul{margin:0 0 18px 18px}
+  .call li{margin-bottom:6px}
+  .call .cta{display:inline-block;margin-top:10px;background:#333;color:#fff;border-radius:3px;padding:11px 26px}
+  .call .cta:hover{background:#000}
+  .call-img{max-width:620px;margin:0 auto 36px}
+
+  footer{text-align:center;padding:40px 0 56px;font-size:12px;color:#bbb}
+  footer a:hover{color:var(--ink)}
+
+  .lb{position:fixed;inset:0;background:rgba(255,255,255,.98);display:none;align-items:center;justify-content:center;z-index:100}
+  .lb.open{display:flex}
+  .lb img{max-width:calc(100vw - 140px);max-height:calc(100vh - 80px);object-fit:contain}
+  .lb button{position:absolute;background:none;border:0;cursor:pointer;color:var(--mute);font:200 34px/1 inherit;padding:16px}
+  .lb button:hover{color:var(--ink)}
+  .lb .x{top:10px;right:14px}
+  .lb .prev{left:8px;top:50%;transform:translateY(-50%)}
+  .lb .next{right:8px;top:50%;transform:translateY(-50%)}
+
+  @media (max-width:700px){
+    header.wrap{padding-top:56px}
+    .cards{grid-template-columns:1fr 1fr;gap:18px}
+    .shops{grid-template-columns:1fr}
+    .masonry{columns:2;column-gap:8px}.masonry figure{margin-bottom:8px}
+    .lb img{max-width:100vw}
+    .lb .prev,.lb .next{display:none}
+  }
+</style>
+</head>
+<body class="home">
+<button id="lang" type="button" aria-label="Nyelv / Language"><span class="hu">EN</span><span class="en">HU</span></button>
+
+<header class="wrap">
+  <a href="#"><img class="logo" src="img/logo.png" alt="photofridge – analog workhouse" width="1400" height="362"></a>
+  <div class="since"><span class="hu">2016 óta</span><span class="en">since 2016</span></div>
+  <nav>
+    <a href="#fridgemagnet" data-p="fridgemagnet"><span class="hu">hűtőmágnes</span><span class="en">fridgemagnet</span></a>
+    <a href="#print" data-p="print">print</a>
+    <a href="#about" data-p="about"><span class="hu">rólam</span><span class="en">about</span></a>
+    <a href="#contact" data-p="contact"><span class="hu">boltok – kapcsolat</span><span class="en">shops – contact</span></a>
+    <a href="#knowhow" data-p="knowhow"><span class="hu">felhívás</span><span class="en">open call</span></a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <!-- HOME -->
+  <section data-page="home">
+    <div class="cards">
+      <a class="card" href="#fridgemagnet"><img src="img/cover-1.jpg" alt="" width="756" height="591"><span class="l"><span class="hu">hűtőmágnes</span><span class="en">fridgemagnet</span></span></a>
+      <a class="card" href="#print"><img src="img/cover-2.jpg" alt="" width="756" height="591"><span class="l">print</span></a>
+      <a class="card" href="#about"><img src="img/cover-3.jpg" alt="" width="756" height="591"><span class="l"><span class="hu">rólam</span><span class="en">about</span></span></a>
+      <a class="card" href="#contact"><img src="img/cover-4.jpg" alt="" width="756" height="591"><span class="l"><span class="hu">boltok – kapcsolat</span><span class="en">shops – contact</span></span></a>
+      <a class="card call" href="#knowhow"><img src="img/about/01.jpg" alt="" width="756" height="591" style="aspect-ratio:756/591"><span class="l"><b><span class="hu">felhívás – tudásátadás</span><span class="en">open call – know-how</span></b></span></a>
+    </div>
+  </section>
+
+  <!-- FRIDGEMAGNET -->
+  <section data-page="fridgemagnet" hidden>
+    <h1 class="title"><span class="hu">hűtőmágnes</span><span class="en">fridgemagnet</span></h1>
+    <h3 class="city">Budapest</h3>
+    <div class="masonry" data-g="magnet" data-from="0" data-to="18"></div>
+    <h3 class="city"><span class="hu">Bécs</span><span class="en">Vienna</span></h3>
+    <div class="masonry" data-g="magnet" data-from="18" data-to="26"></div>
+  </section>
+
+  <!-- PRINT -->
+  <section data-page="print" hidden>
+    <h1 class="title">print</h1>
+    <div class="lead">
+      <p class="hu">Kézi nagyítások barit papírra, saját és Fortepan-negatívokról. Egyedi méretre és paszpartuval is – érdeklődj a kapcsolat oldalon.</p>
+      <p class="en">Hand-made enlargements on baryta paper from original and Fortepan negatives. Custom sizes and passe-partout on request – get in touch on the contact page.</p>
+    </div>
+    <div class="hero-img"><img src="img/print/01.jpg" alt="" width="1600" height="936"></div>
+    <div class="masonry" data-g="print" data-from="1"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section data-page="about" hidden>
+    <h1 class="title"><span class="hu">rólam</span><span class="en">about</span></h1>
+    <div class="lead">
+      <h2><span class="hu">hűtőmágnesek</span><span class="en">fridgemagnets</span></h2>
+      <p class="en">Every photofridge magnet is an analog photograph. They are hand-enlarged on baryta paper from original negatives, or reproduced negatives of the Fortepan archive. Hand-cut and mounted onto a magnetic sheet.</p>
+      <p class="hu">Minden általam gyártott mágnes analóg fénykép. Barit papírra készült kézi nagyítás, saját gyűjtésű vagy a Fortepan archívumából származó fotó repro negatívjáról. Kézzel vágva és mágneslapra kasírozva.</p>
+    </div>
+    <div class="masonry" data-g="about"></div>
+    <dl class="specs">
+      <dt><span class="hu">labor info – sötétkamra-készlet</span><span class="en">labor info – darkroom stock spec.</span></dt>
+      <dt><span class="hu">film és negatív</span><span class="en">film and negative</span></dt>
+      <dd>Ilford Delta 100, Fuji GX680 camera, Ilford DD-X developer</dd>
+      <dt><span class="hu">papír</span><span class="en">paper</span></dt>
+      <dd>Foma 111, 131 FB papers<br>Ilford Multigrade FB paper</dd>
+      <dt><span class="hu">előhívók</span><span class="en">developers</span></dt>
+      <dd>ID-14 hard paper dev<br>Bürki and Jenny toning dev. (modified)</dd>
+      <dt><span class="hu">színezés: tea</span><span class="en">colouring: tea</span></dt>
+    </dl>
+  </section>
+
+  <!-- SHOPS / CONTACT -->
+  <section data-page="contact" hidden>
+    <h1 class="title"><span class="hu">boltok – kapcsolat</span><span class="en">shops – contact</span></h1>
+    <div class="shops">
+      <div>
+        <h2 style="margin-top:0"><span class="hu">Boltok – itt kapható</span><span class="en">Where to buy</span></h2>
+        <h2>BUDAPEST</h2>
+        <ul>
+          <li>Buborék Design Shop</li><li>Bestsellers Bookshop</li><li>Books Massolit book shop</li><li>Café Analóg</li>
+          <li>F8 Vintage Camera Shop</li><li>Intuita gift shop</li><li>Lovechild Vintage</li><li>LÚD LABor paper and design</li>
+          <li>Margitka Vintage and Art</li><li>Maritime Hajósbolt</li><li>Mola Mola Gallery</li><li>Műcsarnok Múzeum Shop</li>
+          <li>Lampersky Fotó Bizományi</li><li>Pesti Kornél Gift Shop</li><li>Rododendron Design</li><li>Szputnyik Shop D-20</li>
+          <li>Vince Bookshop, Müpa</li>
+        </ul>
+      </div>
+      <div>
+        <h2 style="margin-top:0">BALATON</h2>
+        <ul><li>Móló Spájz, Révfülöp</li><li>Türkiz, Tihany</li><li>Vaszary Galéria, Balatonfüred</li><li>Vitorlázeum – Hajózási Múzeum, Balatonfüred</li></ul>
+        <h2>SZENTENDRE</h2>
+        <ul><li>Líra Könyvesbolt</li><li>Newsee.Store Galéria Kávézó-Teázó</li></ul>
+        <h2>VESZPRÉM</h2>
+        <ul><li>Óváros Galéria</li></ul>
+      </div>
+    </div>
+    <div class="masonry two" data-g="shops"></div>
+
+    <div class="contact">
+      Ladinek Viktor &nbsp;|&nbsp; <a href="mailto:viktorladinek@gmail.com">viktorladinek@gmail.com</a><br>
+      <a href="tel:+36706020288">06 70 602 0288</a> &nbsp;|&nbsp; #photofridge_<br>
+      <a href="https://ladilom.weebly.com" rel="noopener">ladilom.weebly.com</a>
+    </div>
+    <form id="mailform">
+      <label for="f-name"><span class="hu">Név</span><span class="en">Name</span> *</label>
+      <input id="f-name" required>
+      <label for="f-msg"><span class="hu">Üzenet</span><span class="en">Message</span> *</label>
+      <textarea id="f-msg" required></textarea>
+      <button class="send" type="submit"><span class="hu">Küldés</span><span class="en">Send</span></button>
+      <p class="note"><span class="hu">A gomb a saját leveleződet nyitja meg a kitöltött üzenettel.</span><span class="en">The button opens your own e-mail app with the message filled in.</span></p>
+    </form>
+  </section>
+
+  <!-- KNOW-HOW CALL -->
+  <section data-page="knowhow" hidden>
+    <h1 class="title"><span class="hu">felhívás – tudásátadás</span><span class="en">open call – know-how</span></h1>
+    <div class="call-img"><img src="img/about/05.jpg" alt="" width="331" height="481" style="max-height:420px;width:auto;margin:0 auto"></div>
+    <div class="call hu">
+      <p>2016 óta minden photofridge mágnes kézzel készül, a sötétkamrában. Ezt a tudást szeretném továbbadni valakinek, aki szívesen dolgozik a kezével, és fontos neki az analóg fotó.</p>
+      <h2>Mit adok át?</h2>
+      <ul>
+        <li>a teljes folyamatot: repro negatív, kézi nagyítás barit papírra, előhívás, tea-színezés, vágás, kasírozás</li>
+        <li>a bevált anyagokat, receptúrákat és beszerzési forrásokat</li>
+        <li>a gyártás és a bolti értékesítés tapasztalatait, kapcsolatait</li>
+      </ul>
+      <h2>Kinek szól?</h2>
+      <p>Annak, akit érdekel a kézműves fotólabor, és van ideje és türelme megtanulni. Előzetes sötétkamrás tapasztalat jól jön, de nem feltétel.</p>
+      <h2>Hogyan jelentkezhetsz?</h2>
+      <p>Írj pár sort magadról: mi érdekel, mennyi időd van rá, és dolgoztál-e már analóg fotóval.</p>
+      <a class="cta" href="mailto:viktorladinek@gmail.com?subject=photofridge%20%E2%80%93%20tud%C3%A1s%C3%A1tad%C3%A1s">Jelentkezem</a>
+    </div>
+    <div class="call en">
+      <p>Since 2016 every photofridge magnet has been made by hand in the darkroom. I would like to pass this know-how on to someone who enjoys working with their hands and cares about analog photography.</p>
+      <h2>What I pass on</h2>
+      <ul>
+        <li>the whole process: repro negatives, hand enlarging on baryta paper, developing, tea toning, cutting, mounting</li>
+        <li>proven materials, recipes and suppliers</li>
+        <li>experience and contacts from production and selling through shops</li>
+      </ul>
+      <h2>Who it is for</h2>
+      <p>Anyone interested in a handmade photo lab who has the time and patience to learn. Darkroom experience helps but is not required.</p>
+      <h2>How to apply</h2>
+      <p>Write a few lines about yourself: what interests you, how much time you have, and whether you have worked with analog photography before.</p>
+      <a class="cta" href="mailto:viktorladinek@gmail.com?subject=photofridge%20%E2%80%93%20know-how">Get in touch</a>
+    </div>
+  </section>
+</main>
+
+<footer>© 2016–<span id="yr"></span> photofridge · <a href="#">analog workhouse</a></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true">
+  <button class="x" type="button" aria-label="×">×</button>
+  <button class="prev" type="button" aria-label="‹">‹</button>
+  <img alt="">
+  <button class="next" type="button" aria-label="›">›</button>
+</div>
+
+<script>
+const IMG = {"cover":[["img/cover-1.jpg",756,591],["img/cover-2.jpg",756,591],["img/cover-3.jpg",756,591],["img/cover-4.jpg",756,591]],"magnet":[["img/magnet/01.jpg",743,743],["img/magnet/02.jpg",742,743],["img/magnet/03.jpg",743,743],["img/magnet/04.jpg",743,742],["img/magnet/05.jpg",742,742],["img/magnet/06.jpg",743,742],["img/magnet/07.jpg",743,743],["img/magnet/08.jpg",742,743],["img/magnet/09.jpg",743,743],["img/magnet/10.jpg",743,743],["img/magnet/11.jpg",742,743],["img/magnet/12.jpg",743,743],["img/magnet/13.jpg",743,742],["img/magnet/14.jpg",742,742],["img/magnet/15.jpg",743,742],["img/magnet/16.jpg",743,743],["img/magnet/17.jpg",742,743],["img/magnet/18.jpg",743,743],["img/magnet/19.jpg",1054,790],["img/magnet/20.jpg",591,790],["img/magnet/21.jpg",591,790],["img/magnet/22.jpg",593,790],["img/magnet/23.jpg",590,790],["img/magnet/24.jpg",1053,790],["img/magnet/25.jpg",1100,825],["img/magnet/26.jpg",1100,825]],"about":[["img/about/01.jpg",651,420],["img/about/02.jpg",560,420],["img/about/03.jpg",631,420],["img/about/04.jpg",630,420],["img/about/05.jpg",331,481],["img/about/06.jpg",722,481],["img/about/07.jpg",321,481],["img/about/08.jpg",360,481],["img/about/09.jpg",722,481],["img/about/10.jpg",718,479],["img/about/11.jpg",717,479],["img/about/12.jpg",319,479],["img/about/13.jpg",718,479],["img/about/14.jpg",756,503],["img/about/15.jpg",755,503],["img/about/16.jpg",977,503],["img/about/17.jpg",653,420],["img/about/18.jpg",560,420],["img/about/19.jpg",630,420],["img/about/20.jpg",629,420],["img/about/21.jpg",877,537],["img/about/22.jpg",805,537],["img/about/23.jpg",806,537],["img/about/24.jpg",786,589],["img/about/25.jpg",418,589],["img/about/26.jpg",786,589],["img/about/27.jpg",482,589]],"print":[["img/print/01.jpg",1600,936],["img/print/02.jpg",660,412],["img/print/03.jpg",576,412],["img/print/04.jpg",619,412],["img/print/05.jpg",617,412]],"shops":[["img/shops/01.jpg",737,982],["img/shops/02.jpg",1471,982],["img/shops/03.jpg",947,1263],["img/shops/04.jpg",1261,1263],["img/shops/05.jpg",1169,780],["img/shops/06.jpg",1039,780],["img/shops/07.jpg",903,1204],["img/shops/08.jpg",1305,1204],["img/shops/09.jpg",1115,1093],["img/shops/10.jpg",1093,1093],["img/shops/11.jpg",1413,1060],["img/shops/12.jpg",795,1060],["img/shops/13.jpg",947,947],["img/shops/14.jpg",1261,947],["img/shops/15.jpg",1103,829],["img/shops/16.jpg",1105,829],["img/shops/17.jpg",883,884],["img/shops/18.jpg",1325,884],["img/shops/19.jpg",1039,780],["img/shops/20.jpg",1169,780],["img/shops/21.jpg",1261,947],["img/shops/22.jpg",947,947],["img/shops/23.jpg",1039,780],["img/shops/24.jpg",1169,780]]}
+;
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+
+// galleries
+$$("[data-g]").forEach(el => {
+  const list = IMG[el.dataset.g].slice(+(el.dataset.from || 0), el.dataset.to ? +el.dataset.to : undefined);
+  el.innerHTML = list.map(([src, w, h]) =>
+    `<figure><img src="${src}" width="${w}" height="${h}" alt="" loading="lazy"></figure>`).join("");
+});
+
+// lightbox – per gallery
+const lb = $("#lb"), lbImg = lb.querySelector("img");
+let set = [], idx = 0;
+function show(i){ idx = (i + set.length) % set.length; lbImg.src = set[idx]; }
+function open(list, i){ set = list; show(i); lb.classList.add("open"); document.body.style.overflow = "hidden"; }
+function close(){ lb.classList.remove("open"); document.body.style.overflow = ""; }
+document.addEventListener("click", e => {
+  const f = e.target.closest(".masonry figure, .hero-img"); if (!f) return;
+  const sec = f.closest("section");
+  const imgs = [...sec.querySelectorAll(".hero-img img, .masonry img")];
+  open(imgs.map(i => i.getAttribute("src")), imgs.indexOf(f.querySelector("img")));
+});
+lb.addEventListener("click", e => {
+  if (e.target.closest(".prev")) show(idx - 1);
+  else if (e.target.closest(".next") || e.target === lbImg) show(idx + 1);
+  else close();
+});
+document.addEventListener("keydown", e => {
+  if (!lb.classList.contains("open")) return;
+  if (e.key === "Escape") close();
+  if (e.key === "ArrowRight") show(idx + 1);
+  if (e.key === "ArrowLeft") show(idx - 1);
+});
+let tx = 0;
+lb.addEventListener("touchstart", e => tx = e.touches[0].clientX, {passive:true});
+lb.addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 40) show(idx + (d < 0 ? 1 : -1)); });
+
+// routing
+const PAGES = ["fridgemagnet", "print", "about", "contact", "knowhow"];
+function route(){
+  const h = location.hash.slice(1), p = PAGES.includes(h) ? h : "home";
+  $$("[data-page]").forEach(s => s.hidden = s.dataset.page !== p);
+  $$("nav a").forEach(a => a.classList.toggle("on", a.dataset.p === p));
+  document.body.classList.toggle("home", p === "home");
+  scrollTo(0, 0);
+}
+addEventListener("hashchange", route);
+
+// mailto form
+$("#mailform").addEventListener("submit", e => {
+  e.preventDefault();
+  const n = $("#f-name").value.trim(), m = $("#f-msg").value.trim();
+  location.href = "mailto:viktorladinek@gmail.com?subject=" + encodeURIComponent("photofridge – " + n) + "&body=" + encodeURIComponent(m + "\n\n" + n);
+});
+
+$("#lang").addEventListener("click", () => {
+  const l = document.documentElement.dataset.lang === "hu" ? "en" : "hu";
+  document.documentElement.dataset.lang = l; document.documentElement.lang = l;
+  localStorage.setItem("photofridge-lang", l);
+});
+$("#yr").textContent = new Date().getFullYear();
+route();
+</script>
+</body>
+</html>
